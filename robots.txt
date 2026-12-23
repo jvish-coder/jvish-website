@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
 Sitemap: https://jvish.my/sitemap.xml
+
+# LLM / AEO site guides
+# https://jvish.my/llms.txt
+# https://jvish.my/llms-full.txt
