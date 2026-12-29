@@ -1,4 +1,4 @@
-export const ENQUIRY_ENDPOINT = "https://formsubmit.co/ajax/hello@jvish.my";
+export const ENQUIRY_ENDPOINT = "https://formsubmit.co/ajax/dd08a2956122a427df1fd0581f5fa60c";
 
 export const ENQUIRY_EVENT_TYPES = [
   "Mall Roadshow / Concourse Activation",
