@@ -1,8 +1,8 @@
 # Jvish Sdn Bhd
 
-> On-ground event production company in Kuala Lumpur, Malaysia. Jvish plans, fabricates, and executes events in-house — roadshows, brand activations, PR launches, exhibitions, carnivals, and more. Founder-led. One team. Zero handoffs.
+> Event management and brand activation agency in Kuala Lumpur, Malaysia. Jvish plans, fabricates, and executes events in-house — roadshows, brand activations, PR launches, exhibitions, carnivals, and more. Founder-led. One team. Zero handoffs.
 
-Jvish Sdn Bhd (also styled Jvish) is a KL-based event production company. The team coordinates the brief and physically builds booths, signage, stage sets, and branded installations in its own workshop, then runs the event on the ground.
+Jvish Sdn Bhd is a KL-based event production company. The team coordinates the brief and physically builds booths, signage, stage sets, and branded installations in its own workshop, then runs the event on the ground.
 
 - Website: https://jvish.my/
 - Email: hello@jvish.my
@@ -32,5 +32,9 @@ Seven steps: Discovery, Concept, Proposal, Build, Execution, Wrap-Up, Debrief. B
 
 ## Key pages
 
-- [Home](https://jvish.my/): positioning, work, process, FAQ, and quote form
+- [Home](https://jvish.my/): positioning, work, process, FAQ, and brief builder
+- [Work](https://jvish.my/work): verified portfolio
+- [Services](https://jvish.my/services): capabilities and fabrication
+- [About](https://jvish.my/about): founders, process, and coverage
+- [Event Brief Builder](https://jvish.my/contact): structured enquiry
 - [Full site guide](https://jvish.my/llms-full.txt): services, portfolio, process, and contact details
