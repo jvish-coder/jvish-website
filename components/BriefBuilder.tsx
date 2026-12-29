@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { PUZZLE_COLORS, puzzleOverlap } from "@/lib/puzzle";
+import { submitEnquiry } from "@/lib/enquiry";
 import { COMPANY, mailtoHref, whatsappHref } from "@/lib/site";
 import { trackBriefStep, trackLead } from "@/lib/track";
 
@@ -64,6 +65,8 @@ export function BriefBuilder({
 }) {
   const [step, setStep] = useState(1);
   const [copied, setCopied] = useState(false);
+  const [enquiryStatus, setEnquiryStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [enquiryError, setEnquiryError] = useState("");
   const panelRef = useRef<HTMLDivElement>(null);
   const [form, setForm] = useState<BriefState>({
     ...empty,
@@ -246,7 +249,54 @@ export function BriefBuilder({
           <div className="bg-ink p-5 text-white">
             <p className="font-editorial text-xs uppercase tracking-[0.18em] text-white/50">Structured brief</p>
             <pre className="mt-3 whitespace-pre-wrap font-sans text-sm leading-6 text-white/85">{summary}</pre>
+            {enquiryStatus === "success" ? (
+              <p className="mt-5 font-display text-xl font-extrabold leading-snug" role="status">
+                Thanks! Joey or Jinny will get back to you within 1 working day.
+              </p>
+            ) : (
             <div className="mt-5 flex flex-wrap gap-3">
+              <button
+                type="button"
+                className="bg-[#F6C445] px-4 py-2 font-editorial text-sm font-bold text-ink disabled:opacity-50"
+                disabled={enquiryStatus === "sending"}
+                onClick={async () => {
+                  if (!form.name.trim() || !form.email.trim() || !form.phone.trim()) {
+                    setEnquiryStatus("error");
+                    setEnquiryError("Please add your name, email, and WhatsApp before sending the enquiry.");
+                    return;
+                  }
+                  setEnquiryStatus("sending");
+                  setEnquiryError("");
+                  try {
+                    const result = await submitEnquiry({
+                      name: form.name,
+                      company: form.company,
+                      email: form.email,
+                      phone: form.phone,
+                      eventType: form.eventType,
+                      eventDate: form.timing,
+                      estimatedGuests: form.scale,
+                      budget: form.budget,
+                      message: form.notes.trim() || summary,
+                      honey: "",
+                    });
+                    if (!result.ok) {
+                      setEnquiryStatus("error");
+                      setEnquiryError(result.message);
+                      return;
+                    }
+                    if (!result.ignored) {
+                      trackLead(form.eventType || "enquiry", "enquiry");
+                    }
+                    setEnquiryStatus("success");
+                  } catch {
+                    setEnquiryStatus("error");
+                    setEnquiryError("The enquiry could not be sent.");
+                  }
+                }}
+              >
+                {enquiryStatus === "sending" ? "Sending…" : "Send as enquiry"}
+              </button>
               <button
                 type="button"
                 className="bg-white px-4 py-2 font-editorial text-sm font-semibold text-ink"
@@ -274,8 +324,25 @@ export function BriefBuilder({
                 Send by email
               </a>
             </div>
+            )}
+            {enquiryStatus === "error" ? (
+              <div className="mt-4 border border-white/20 p-4" role="alert">
+                <p className="text-sm leading-6 text-white">{enquiryError}</p>
+                <p className="mt-2 text-sm leading-6 text-white/70">
+                  You can also WhatsApp Joey and Jinny directly.
+                </p>
+                <a
+                  className="mt-3 inline-flex bg-[#128C7E] px-4 py-2 font-editorial text-sm font-semibold text-white"
+                  href={whatsappHref(`Hi Jvish, I would like to discuss an event.\n\n${summary}`)}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  WhatsApp {COMPANY.whatsappDisplay}
+                </a>
+              </div>
+            ) : null}
             <p className="mt-3 text-xs text-white/55">
-              WhatsApp opens {COMPANY.whatsappDisplay}. Email goes to {COMPANY.email}. No form backend is required.
+              Send as enquiry emails {COMPANY.email}. WhatsApp opens {COMPANY.whatsappDisplay}. Email opens your mail app.
             </p>
           </div>
         </div>

@@ -44,7 +44,7 @@ export function ClosingCta() {
             Brief the founders. They will be the ones on site. Share the format, scale, venue, and timing. Jvish replies within 24 hours.
           </p>
           <Link
-            href="/contact"
+            href="/contact/#enquiry"
             className="mt-8 inline-flex bg-ink px-5 py-3 font-editorial text-sm font-bold text-white"
           >
             Brief the founders

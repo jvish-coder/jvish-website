@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { BriefFromSearch } from "@/components/BriefFromSearch";
+import { EnquirySection } from "@/components/EnquirySection";
 import { JsonLd } from "@/components/JsonLd";
 import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { SiteImage } from "@/components/SiteImage";
@@ -10,12 +11,13 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Event Brief Builder",
   description:
-    "Brief Joey Ong and Jinny Liu directly. Build a structured Jvish event brief and send it by WhatsApp or email. Replies within 24 hours.",
+    "Tell Jvish about your event. Send an enquiry to Joey Ong and Jinny Liu, or build a structured brief. Replies within 1 working day.",
   path: "/contact",
 });
 
 export default function ContactPage() {
   return (
+    <>
     <section className="relative mx-auto grid max-w-6xl gap-12 overflow-x-clip px-5 py-16 lg:grid-cols-[0.85fr_1.15fr]">
       <div className="pointer-events-none absolute -right-16 top-8 hidden w-40 md:block">
         <PuzzlePiece color="#BFC5FF" rotate={18} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
@@ -39,7 +41,7 @@ export default function ContactPage() {
           Talk to Joey and Jinny directly.
         </h1>
         <p className="mt-4 leading-7 text-muted">
-          The founders you brief are the founders on site. Complete the four steps, then copy the summary or send it on WhatsApp or email.
+          The founders you brief are the founders on site. Send the enquiry form, or complete the four-step brief and send it as an enquiry, on WhatsApp, or by email.
         </p>
         <div className="relative mt-8 aspect-[3/2] overflow-hidden">
           <SiteImage
@@ -61,5 +63,7 @@ export default function ContactPage() {
         <BriefFromSearch />
       </Suspense>
     </section>
+    <EnquirySection />
+  </>
   );
 }

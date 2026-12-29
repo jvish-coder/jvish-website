@@ -71,7 +71,7 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
-              href="/contact"
+              href="/#enquiry"
               className="bg-ink px-5 py-3 font-editorial text-sm font-bold text-white"
             >
               Brief the founders

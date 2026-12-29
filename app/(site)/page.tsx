@@ -1,4 +1,5 @@
 import { ClosingCta } from "@/components/ClosingCta";
+import { EnquirySection } from "@/components/EnquirySection";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { FoundersSection } from "@/components/FoundersSection";
 import { Hero } from "@/components/Hero";
@@ -101,6 +102,7 @@ export default async function HomePage() {
         </div>
       </section>
       <ClosingCta />
+      <EnquirySection />
     </>
   );
 }

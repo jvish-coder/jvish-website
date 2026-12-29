@@ -38,7 +38,7 @@ export function Header() {
             </Link>
           ))}
           <Link
-            href="/contact"
+            href="/contact/#enquiry"
             className="bg-ink px-4 py-2 font-editorial text-sm font-bold text-white"
           >
             Brief the founders
@@ -68,7 +68,7 @@ export function Header() {
               </Link>
             ))}
             <Link
-              href="/contact"
+              href="/contact/#enquiry"
               className="bg-ink px-4 py-2 text-center font-editorial text-sm font-bold text-white"
               onClick={() => setOpen(false)}
             >
