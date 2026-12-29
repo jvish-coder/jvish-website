@@ -1,0 +1,47 @@
+import type { Metadata } from "next";
+import { Montserrat } from "next/font/google";
+import { COMPANY, SITE_URL } from "@/lib/site";
+import "./globals.css";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-montserrat",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Jvish Sdn Bhd — Event Management & Brand Activation Malaysia",
+    template: "%s · Jvish Sdn Bhd",
+  },
+  description:
+    "Jvish Sdn Bhd is Malaysia's event management and brand activation partner. We plan, fabricate, and run roadshows, launches, walkathons, and corporate experiences.",
+  applicationName: COMPANY.legalName,
+  authors: [{ name: COMPANY.legalName }],
+  alternates: {
+    canonical: SITE_URL,
+    languages: {
+      "en-MY": SITE_URL,
+      "x-default": SITE_URL,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_MY",
+    siteName: COMPANY.legalName,
+    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.jpg"],
+  },
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html lang="en-MY" className={`${montserrat.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-paper text-ink">{children}</body>
+    </html>
+  );
+}
