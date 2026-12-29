@@ -133,7 +133,7 @@ Based in Kuala Lumpur at Bandar Sri Damansara; executes events Malaysia-wide.
 Seven steps from Discovery to Debrief, with both founders accountable throughout. Post-event summary within 5 working days.
 
 **How do I request a quote?**  
-Event Brief Builder on https://jvish.my/contact, email hello@jvish.my, or WhatsApp from the site. Reply within 24 hours.
+Enquiry form on https://jvish.my/, email hello@jvish.my, or WhatsApp from the site. Reply within 24 hours.
 
 ## Contact
 
@@ -142,14 +142,10 @@ Event Brief Builder on https://jvish.my/contact, email hello@jvish.my, or WhatsA
 - WhatsApp: https://wa.me/60108261534
 - Instagram: https://www.instagram.com/jvishevent/ (@jvishevent)
 - Address: 3, Jalan Tembaga, SD5/2C, Bandar Sri Damansara, 52200 Kuala Lumpur, Wilayah Persekutuan, Malaysia
-- Event Brief Builder: https://jvish.my/contact
+- Quote form: https://jvish.my/#contact
 
 ## Optional
 
 - [Home](https://jvish.my/)
-- [Work](https://jvish.my/work)
-- [Services](https://jvish.my/services)
-- [About](https://jvish.my/about)
-- [Event Brief Builder](https://jvish.my/contact)
 - [Short LLM guide](https://jvish.my/llms.txt)
 - [Sitemap](https://jvish.my/sitemap.xml)
