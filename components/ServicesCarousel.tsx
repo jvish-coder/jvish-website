@@ -107,7 +107,7 @@ export function ServicesCarousel({ services }: { services: ServiceItem[] }) {
               aria-roledescription="slide"
               aria-label={`${serviceIndex + 1} of ${services.length}: ${service.title}`}
             >
-              <ServiceCard service={service} index={serviceIndex} />
+              <ServiceCard service={service} index={serviceIndex} compact />
             </div>
           ))}
         </div>

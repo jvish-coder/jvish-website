@@ -238,14 +238,15 @@ body {
 }
 
 .services-carousel-track {
-  --services-card: 85%;
+  --services-card: 79%;
   display: flex;
-  gap: 1.25rem;
+  align-items: stretch;
+  gap: 0.9rem;
   overflow-x: auto;
   overflow-y: hidden;
   scroll-snap-type: x mandatory;
   scroll-padding-inline: 0.15rem;
-  padding: 0.35rem 0.9rem 1.1rem 0.15rem;
+  padding: 0.35rem 0.9rem 0.7rem 0.15rem;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
 }
@@ -260,9 +261,18 @@ body {
 }
 
 .services-carousel-card {
+  display: flex;
   flex: 0 0 var(--services-card);
   scroll-snap-align: start;
   scroll-snap-stop: always;
+}
+
+.service-card-compact {
+  min-height: 0;
+}
+
+.service-card-compact .sticker {
+  padding: 0.18rem 0.45rem;
 }
 
 .services-carousel-track::after {
@@ -275,7 +285,7 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  margin-top: 1.25rem;
+  margin-top: 0.85rem;
 }
 
 .services-carousel-arrow {
@@ -310,7 +320,12 @@ body {
 
 @media (min-width: 768px) {
   .services-carousel-track {
-    --services-card: calc((100% - 1.25rem) / 2.15);
+    --services-card: calc((100% - 3rem) / 3.22);
+    gap: 1rem;
+  }
+
+  .service-card-compact {
+    min-height: 0;
   }
 
   .services-carousel-controls {
