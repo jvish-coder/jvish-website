@@ -170,10 +170,18 @@ export async function getEventBySlug(slug: string): Promise<EventItem | undefine
 
 export async function getServices(): Promise<ServiceItem[]> {
   const remote = await fetchSanity<ServiceItem[]>(serviceQuery);
-  return (remote?.length ? remote : seedServices).map((service) => ({
-    ...service,
-    description: currentWording(service.description),
-  }));
+  const services = remote?.length ? remote : seedServices;
+  const ideation = seedServices.find((service) => service.slug === "ideation-concept-development");
+  const withIdeation =
+    ideation && !services.some((service) => service.slug === ideation.slug)
+      ? [ideation, ...services]
+      : services;
+  return withIdeation
+    .map((service) => ({
+      ...service,
+      description: currentWording(service.description),
+    }))
+    .sort((a, b) => a.sortOrder - b.sortOrder);
 }
 
 export async function getFaqs(): Promise<FaqItem[]> {

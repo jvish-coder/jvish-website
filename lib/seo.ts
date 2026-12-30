@@ -60,7 +60,7 @@ export function organizationJsonLd(settings: SiteSettings) {
         logo: `${SITE_URL}/images/jvish-logo.png`,
         image: `${SITE_URL}${OG_IMAGE_PATH}`,
         description:
-          "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
+          "Jvish is a Kuala Lumpur on-ground activation company: ideation, event management and in-house booth and stage fabrication, working directly with project owners and organisers across Malaysia.",
         foundingDate: COMPANY.foundingDate,
         email: settings.email || COMPANY.email,
         telephone: `+${settings.whatsapp || COMPANY.whatsappE164}`,

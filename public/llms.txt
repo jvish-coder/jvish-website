@@ -1,6 +1,6 @@
 # Jvish Sdn Bhd
 
-> Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia. Joey Ong and Jinny Liu lead every project themselves.
+> Jvish is a Kuala Lumpur on-ground activation company: ideation, event management and in-house booth and stage fabrication, working directly with project owners and organisers across Malaysia. Joey Ong and Jinny Liu lead every project themselves.
 
 Headline on the site: "We piece it together. In person."
 
@@ -13,6 +13,7 @@ Headline on the site: "We piece it together. In person."
 
 ## Services
 
+- [Ideation & concept development](https://jvish.my/services/ideation-concept-development/): Shape the idea with the project owner before anything is built.
 - [Mall Roadshows & Concourse Activations](https://jvish.my/services/mall-roadshows-concourse-activations/): High-traffic retail floors, built to convert attention into a brand moment.
 - [Mass Walkathons & Sports Events](https://jvish.my/services/mass-walkathons-sports-events/): Crowd flow, route, recovery, and flag-off — directed on the ground.
 - [PR & Product Launches](https://jvish.my/services/pr-product-launches/): A launch room, a stage, and a story the press and guests can walk into.

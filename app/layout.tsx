@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s · Jvish Sdn Bhd",
   },
   description:
-    "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
+    "Jvish is a Kuala Lumpur on-ground activation company: ideation, event management and in-house booth and stage fabrication, working directly with project owners and organisers across Malaysia.",
   applicationName: COMPANY.legalName,
   authors: [{ name: COMPANY.legalName }],
   alternates: {

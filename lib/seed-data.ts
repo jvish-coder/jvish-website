@@ -14,7 +14,7 @@ export const seedSettings: SiteSettings = {
   instagramUrl: "https://www.instagram.com/jvishevent/",
   heroHeadline: "We piece it together. In person.",
   heroSubheadline:
-    "Jvish is an event management and fabrication company in Kuala Lumpur. We coordinate your event end to end, build your booths and stages in our own workshop, and activate your brand on the ground, anywhere in Malaysia. Joey Ong and Jinny Liu lead every project themselves.",
+    "Jvish is an on-ground activation company in Kuala Lumpur. We work directly with project owners and organisers, from the first idea to the last guest: we shape the concept, manage every detail, build your booths and stages in our own workshop, and run your activation on the ground, anywhere in Malaysia. Joey Ong and Jinny Liu lead every project themselves.",
 };
 
 export const seedBrands: BrandMark[] = [
@@ -495,6 +495,20 @@ export const seedEvents: EventItem[] = [
 ];
 
 export const seedServices: ServiceItem[] = [
+  {
+    title: "Ideation & concept development",
+    slug: "ideation-concept-development",
+    tagline: "Shape the idea with the project owner before anything is built.",
+    description:
+      "Jvish works directly with project owners and organisers to develop the concept, guest journey, and event idea before coordination, fabrication, and on-ground activation.",
+    deliverables: [
+      "Concept and guest journey",
+      "Direct planning with the project owner or organiser",
+      "A proposal shaped around the brief",
+    ],
+    iconKey: "launch",
+    sortOrder: 0,
+  },
   {
     title: "Mall Roadshows & Concourse Activations",
     slug: "mall-roadshows-concourse-activations",

@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services",
   description:
-    "Jvish services: mall roadshows, mass walkathons, PR launches, corporate experiences, exhibition booths, and in-house fabrication across Malaysia.",
+    "Jvish on-ground activation services: ideation and concept development, mall roadshows, mass walkathons, PR launches, corporate experiences, exhibition booths, and in-house fabrication across Malaysia.",
   path: "/services",
 });
 

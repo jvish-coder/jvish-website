@@ -5,7 +5,6 @@ import { FoundersSection } from "@/components/FoundersSection";
 import { Hero } from "@/components/Hero";
 import { HighlightReel } from "@/components/HighlightReel";
 import { JsonLd } from "@/components/JsonLd";
-import { OfferStrip } from "@/components/OfferStrip";
 import { ProcessPuzzle } from "@/components/ProcessPuzzle";
 import { SectionEdge } from "@/components/SectionEdge";
 import { Reveal } from "@/components/Reveal";
@@ -20,7 +19,7 @@ export const metadata = {
   ...pageMetadata({
     title: "Jvish Sdn Bhd — Event Management & Brand Activation Malaysia",
     description:
-      "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
+      "Jvish is a Kuala Lumpur on-ground activation company: ideation, event management and in-house booth and stage fabrication, working directly with project owners and organisers across Malaysia.",
     path: "/",
   }),
   title: {
@@ -41,7 +40,6 @@ export default async function HomePage() {
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
       <JsonLd data={highlightReelJsonLd()} />
       <Hero />
-      <OfferStrip />
       <TrustStrip />
       <Reveal>
         <FoundersSection />
