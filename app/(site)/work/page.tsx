@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Work",
   description:
-    "Verified Jvish portfolio: mall roadshows, PR launches, walkathons, sports activations, and corporate brand events across Malaysia.",
+    "Jvish portfolio: mall roadshows, PR launches, walkathons, sports activations, and corporate brand events across Malaysia.",
   path: "/work",
 });
 

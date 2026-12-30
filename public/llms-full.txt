@@ -1,155 +1,210 @@
 # Jvish Sdn Bhd — full site guide
 
-> On-ground event production in Kuala Lumpur. We build it. We run it.
+> Jvish is an event management and brand activation agency in Kuala Lumpur that builds booths and stages in its own workshop. Founders Joey Ong and Jinny Liu run events on the ground, anywhere in Malaysia.
 
 This file summarises the public content on https://jvish.my/. It does not add claims beyond that site.
 
 ## Positioning
 
-Jvish is KL's on-ground event production company. The team plans, fabricates, and executes events under one roof: strategy, workshop build, and live delivery. The public line is: "We Build the Experiences Your Audience Walks Into." Supporting proof points on the site:
+Headline: "We piece it together. In person."
 
-- In-house fabrication — not outsourced
-- Any event format, any brief
-- Both founders on-ground, every time
-- KL-based, Malaysia-wide execution
+- Jvish plans, fabricates, and executes under one roof. Booth structures, signage, stage sets, and branded installations are built by the same team that shows up on the ground.
+- Founder-led: from the first brief to pack-down, Joey Ong and Jinny Liu run every project personally.
+- Based at Bandar Sri Damansara, Kuala Lumpur, with Malaysia-wide execution. Founded in March 2021.
 
-Jvish does not specialise in one event type. Formats named on the site include brand activations, mall roadshows, PR launches, exhibition booths, carnivals, corporate events, gala dinners, walkathons, and competitions. The team also delivers private dinners and selected on-ground coordination support.
+## Services
 
-Most event companies coordinate vendors. Jvish also physically builds what is briefed: booth structures, signage, stage sets, and branded installations. The site states the workshop, tools, and hands are Jvish's own.
+### Mall Roadshows & Concourse Activations
 
-Scale mentioned on the site: from 50-pax dinners to 5,000-pax outdoor carnivals.
+https://jvish.my/services/mall-roadshows-concourse-activations/
 
-Tagline in the contact section: "Your wish is our brief. Your result is our measure."
-Footer tagline: "Bringing Events to Life, One Wish at a Time."
+High-traffic retail floors, built to convert attention into a brand moment.
 
-## Differentiators
+Jvish plans and builds mall roadshows and concourse activations, including pioneer work at Pavilion Bukit Jalil and a seven-day Level G launch at 1 Utama. The team fabricates the booth, arch, stage, and counters, then runs the floor.
 
-- **In-house fabrication.** Booths, stages, and branded structures are built by Jvish, not outsourced.
-- **Any format, any brief.** No signature event type.
-- **Founders on the ground.** Joey Ong and Jinny Liu are physically present at events.
-- **Objective before aesthetics.** The brief starts with what the client is trying to achieve; design and flow follow.
+What is included:
 
-## Services and formats
+- Concourse and atrium planning
+- Custom booths, arches, and counters
+- Sampling and GWP mechanics
+- On-ground floor management
 
-Named on the homepage marquee and work filters:
+Related projects: Ginvera World Spa × Guardian — Reset Movement; EBENE Bio-Ray Healthcare — PR Launch & CNY Consumer Roadshow 2026; Comvita — Brand Roadshow
 
-- Brand activations
-- Mall roadshows
-- PR launches
-- Exhibition booths
-- Carnivals
-- Corporate events
-- Gala dinners
-- Walkathons
-- Competitions
+### Mass Walkathons & Sports Events
 
-The quote form also lists:
+https://jvish.my/services/mass-walkathons-sports-events/
 
-- Brand Activation / Roadshow
-- PR Launch / Product Launch
-- Exhibition / Trade Show Booth
-- Corporate Event / Annual Dinner
-- Carnival / Walkathon / Outdoor
-- Sound, Lighting & Set Design
-- Not sure yet — just exploring
+Crowd flow, route, recovery, and flag-off — directed on the ground.
 
-Behind-the-scenes work shown on the site: workshop floor, booth fabrication, signage and print, site setup, and installation day.
+From community walkathons to finish-line sports activations, Jvish handles licenses, structures, route signage, participant mechanics, recovery zones, and live event direction. Recent work includes FitArch Walkathon 2026 at Dataran DBKL and EBENE's finish-line zone for The IHH Sky Race 2026.
+
+What is included:
+
+- License application and route planning
+- Flag-off and crowd direction
+- Event structures and signage
+- Recovery zones and participant mechanics
+
+Related projects: FitArch — FitArch Walkathon 2026; EBENE Bio-Ray Healthcare — The IHH Sky Race 2026; EBENE Bio-Ray Healthcare — Community Walkathon 2025
+
+### PR & Product Launches
+
+https://jvish.my/services/pr-product-launches/
+
+A launch room, a stage, and a story the press and guests can walk into.
+
+Jvish produces PR and product launches with fabricated backdrops, AV, stage, sampling, and celebrity or guest handling. Recent launches include EBENE's CNY consumer roadshow, Syahirah Malaysia, and Goldbell Equipment.
+
+What is included:
+
+- Launch concept and guest journey
+- Backdrop fabrication and decor
+- AV, stage, and registration
+- On-ground show calling
+
+Related projects: EBENE Bio-Ray Healthcare — PR Launch & CNY Consumer Roadshow 2026; Syahirah Malaysia — PR Launch & Roadshow 2026; Goldbell Equipment — Forklift Brand Launch and CNY Celebration Event 2026; Ginvera World Spa × Guardian — Reset Movement
+
+### Corporate Conferences & Brand Experiences
+
+https://jvish.my/services/corporate-conferences-brand-experiences/
+
+From private dinners to brand experiences, founders stay on the floor.
+
+Jvish delivers corporate events, private dinners, community appreciation events, exhibition booths, and selected on-ground coordination. Scale on record runs from 50-pax dinners to 5,000-pax outdoor carnivals.
+
+What is included:
+
+- Venue sourcing and guest registration
+- Branded setup, AV, and slide design
+- Exhibition booth design and fabrication
+- On-ground coordination support
+
+Related projects: Goldbell Equipment — Forklift Brand Launch and CNY Celebration Event 2026; BIMAGE Consulting — Exhibition Booth Setup; Power of Life — Private Dinner Event; Ventamin — Community Appreciation Event; Project / Event Coordination — On-Ground Coordination Support
+
+Jvish also covers exhibition booths, carnivals, gala dinners, competitions, private dinners, in-house fabrication, and selected on-ground coordination.
 
 ## Seven-step process
 
-1. **Discovery** — Understand objective, audience, budget, and timeline.
-2. **Concept** — Propose the full event concept, not just a quote.
+1. **Discovery** — We understand your objective, audience, budget, and timeline.
+2. **Concept** — We propose the full event concept, not just a quote.
 3. **Proposal** — Detailed plan with timeline, budget, and vendor map.
-4. **Build** — Fabricate, print, wire, and prep on-site.
-5. **Execution** — Both founders on-ground; run the event start to finish.
-6. **Wrap-Up** — Teardown, logistics, and venue clearance handled by Jvish.
+4. **Build** — Our team fabricates, prints, wires, and preps on-site.
+5. **Execution** — Both founders on-ground. We run it start to finish.
+6. **Wrap-Up** — Teardown, logistics, and venue clearance handled by us.
 7. **Debrief** — Post-event summary and outcomes within 5 working days.
 
-## Portfolio projects named on the site
+## Projects
 
-These are the projects published on https://jvish.my/. No other client results are claimed here.
-
-1. **FitArch — Walkathon 2026**  
-   Community walkathon / mass activation. November 2026 · Dataran DBKL, Kuala Lumpur. Full event direction and on-ground execution for FitArch's 5KM foot-health walkathon alongside KL Car Free Morning, in collaboration with AiFM and Nasional FM — featuring free AI foot screening, Malaysia Book of Records footprint awareness campaign, mascots, and mass flag-off.
+1. **FitArch — FitArch Walkathon 2026**  
+   Mass & Sports Activations. November 2026 · Dataran DBKL, Kuala Lumpur. Full event direction and on-ground execution for FitArch's 5KM foot-health walkathon alongside KL Car Free Morning, in collaboration with AiFM and Nasional FM — featuring free AI foot screening, Malaysia Book of Records footprint awareness campaign, mascots, and mass flag-off.  
+   https://jvish.my/work/fitarch-walkathon-2026/
 
 2. **Ginvera World Spa × Guardian — Reset Movement**  
-   Mall roadshow / PR launch. Sep–Oct 2026 · 1 Utama Shopping Mall, Level G. Seven-day concourse PR launch and experiential roadshow for Ginvera Malaysia and Guardian, built around a custom floral welcome arch, main stage, salt-lamp launch moment, 4-stop RESET Journey activation, and GWP redemption counter.
+   Mall Roadshows & PR Launches. Sep–Oct 2026 · 1 Utama Shopping Mall, Level G. Seven-day concourse PR launch and experiential roadshow for Ginvera Malaysia and Guardian, built around a custom floral welcome arch, main stage, salt-lamp launch moment, 4-stop RESET Journey activation, and GWP redemption counter.  
+   https://jvish.my/work/ginvera-guardian-reset-movement/
 
 3. **EBENE Bio-Ray Healthcare — The IHH Sky Race 2026**  
-   Sports activation / brand partnership. August 2026 · Stadium Merdeka & Merdeka 118. Finish-line sports recovery zone activation for Official Main Partner EBENE Bio-Ray Healthcare, delivering custom-built backdrops, branded counters, assisted post-climb recovery stations, live LED tracking, and 1,000 finisher goodie bags.
+   Mass & Sports Activations. August 2026 · Stadium Merdeka & Merdeka 118. Finish-line sports recovery zone activation for Official Main Partner EBENE Bio-Ray Healthcare, delivering custom-built backdrops, branded counters, assisted post-climb recovery stations, live LED tracking, and 1,000 finisher goodie bags.  
+   https://jvish.my/work/ebene-ihh-sky-race-2026/
 
 4. **EBENE Bio-Ray Healthcare — PR Launch & CNY Consumer Roadshow 2026**  
-   Full-event management with TVB celebrity artists, branded backdrop fabrication, decor setup, consumer mechanics, and on-ground coordination at Sunway Velocity Mall.
+   Mall Roadshows & PR Launches. Sunway Velocity Mall. Full-event management with TVB celebrity artists, branded backdrop fabrication, decor setup, consumer mechanics, and on-ground coordination at Sunway Velocity Mall.  
+   https://jvish.my/work/ebene-pr-launch-cny-roadshow-2026/
 
-5. **Goldbell Equipment — Forklift Brand Launch Event 2026**  
-   A brand launch experience conceptualized by Jvish, covering venue sourcing, branded setup, AV, guest registration, slide design, and on-ground execution.
+5. **Goldbell Equipment — Forklift Brand Launch and CNY Celebration Event 2026**  
+   Corporate & Brand Events. A brand launch experience fully conceptualized by Jvish, from venue sourcing and branded setup to AV, guest registration, slide design, and seamless on-ground execution.  
+   https://jvish.my/work/goldbell-forklift-brand-launch-2026/
 
 6. **Syahirah Malaysia — PR Launch & Roadshow 2026**  
-   Brand launch with custom fragrance sampling booth, AV and stage setup, themed backdrop fabrication, and full event coordination.
+   Mall Roadshows & PR Launches. Brand launch event with custom fragrance sampling booth, AV and stage setup, themed backdrop fabrication, and full event coordination.  
+   https://jvish.my/work/syahirah-pr-launch-roadshow-2026/
 
 7. **BIMAGE Consulting — Exhibition Booth Setup**  
-   Customised exhibition booth covering design, fabrication, carpentry, lighting, installation, application handling, logistics, and on-site execution.
+   Corporate & Brand Events. A customised exhibition booth setup, covering booth design, fabrication, carpentry, lighting, installation, application handling, logistics coordination, and full on-site execution.  
+   https://jvish.my/work/bimage-exhibition-booth/
 
 8. **EBENE Bio-Ray Healthcare — Community Walkathon 2025**  
-   Outdoor branded activation covering license application, ideation, event structures, setup, route signage, participant mechanics, and on-ground logistics. Jvish invited and managed vendors and the GOH.
+   Mass & Sports Activations. Outdoor branded activation from pre to post — license application, ideation, event structures, setup, route signage, participant mechanics, and on-ground logistics. We invited and managed the vendors and GOH too.  
+   https://jvish.my/work/ebene-community-walkathon-2025/
 
 9. **Power of Life — Private Dinner Event**  
-   Customised private dinner from ideation and planning through sourcing, coordination, creative setup, guest experience, and on-ground execution.
+   Corporate & Brand Events. A highly customised private dinner brought to life by Jvish. Working closely with the owner from ideation to planning, sourcing, coordination, creative setup, guest experience, and full on-ground execution.  
+   https://jvish.my/work/power-of-life-private-dinner/
 
 10. **Comvita — Brand Roadshow**  
-    Pioneer brand roadshow at Pavilion Bukit Jalil Mall, from proposal and concept development to design coordination and setup execution.
+   Mall Roadshows & PR Launches. Pavilion Bukit Jalil Shopping Mall. One of our pioneer brand roadshow projects at Pavilion Bukit Jalil Mall, where we helped bring the brand's ideation to life — from proposal and concept development to design coordination and full setup execution.  
+   https://jvish.my/work/comvita-brand-roadshow/
 
 11. **Ventamin — Community Appreciation Event**  
-    Planning, venue sourcing, décor setup, coordination, and customised premium door gift packaging.
+   Corporate & Brand Events. A community appreciation event covering event planning, venue sourcing, décor setup, coordination, and customised premium door gift packaging.  
+   https://jvish.my/work/ventamin-community-appreciation/
 
 12. **Project / Event Coordination — On-Ground Coordination Support**  
-    Coordination support for selected parts of an event, including vendor follow-up, setup supervision, timeline management, guest flow, and on-ground support.
+   Corporate & Brand Events. Coordination support for selected parts of an event, including vendor follow-up, setup supervision, timeline management, guest flow, and on-ground event support.  
+   https://jvish.my/work/on-ground-coordination-support/
 
-## Brands shown on the site
+## Brands Jvish has delivered for
 
-Ai FM, EBENE Bio-Ray Healthcare, Syahirah Malaysia, Goldbell Equipment, Ventamin, Comvita, BIMAGE Consulting, Arcserve, Power of Life, FitArch, Ginvera World Spa, Guardian.
+FitArch, Ginvera World Spa, Guardian, EBENE, Goldbell, Syahirah, BIMAGE, Comvita, Power of Life, Ventamin, Ai FM, Arcserve.
 
 ## Founders
 
 - **Joey Ong** — Co-Founder, Business Development
 - **Jinny Liu** — Co-Founder, Operations
 
-The site states that Joey and Jinny run every project personally, from the first brief to pack-down.
-
-Company founding date in structured data: March 2021.
-
 ## FAQ
 
 **What event formats and services does Jvish cover?**  
-Roadshows, brand activations, PR and product launches, exhibition and trade-show booths, carnivals, corporate events, gala dinners, walkathons, competitions, and private dinners. From 50-pax dinners to 5,000-pax outdoor carnivals.
+Jvish covers roadshows, brand activations, PR and product launches, exhibition and trade-show booths, carnivals, corporate events, gala dinners, walkathons, competitions, and private dinners. If you can brief it, we can build it — from 50-pax dinners to 5,000-pax outdoor carnivals.
 
 **Do you fabricate and produce events in-house?**  
-Yes. Jvish has its own workshop and fabricates booths, stages, signage, and branded structures, then runs the event on-site.
+Yes. Jvish has its own workshop. We fabricate booths, stages, signage, and branded structures ourselves — not outsourced — then show up on-site and run the event from setup through wrap-up.
 
-**Where does Jvish work?**  
-Based in Kuala Lumpur at Bandar Sri Damansara; executes events Malaysia-wide.
+**Where does Jvish work — Kuala Lumpur only, or across Malaysia?**  
+Jvish is based in Kuala Lumpur, at Bandar Sri Damansara, and executes events Malaysia-wide. Recent venues include 1 Utama, Dataran DBKL, Stadium Merdeka, Merdeka 118, Sunway Velocity Mall, and Pavilion Bukit Jalil Mall.
 
-**What does the process look like?**  
-Seven steps from Discovery to Debrief, with both founders accountable throughout. Post-event summary within 5 working days.
+**What does a typical Jvish project timeline and process look like?**  
+Every project follows seven steps: Discovery, Concept, Proposal, Build, Execution, Wrap-Up, and Debrief. Both founders stay accountable at every step. After the event, we send a post-event summary and outcomes within 5 working days. Share your date, location, and budget in the brief and we will come back with a plan.
 
-**How do I request a quote?**  
-Enquiry form on https://jvish.my/contact, email hello@jvish.my, or WhatsApp from the site. Reply within 1 working day.
+**How do I request a quote from Jvish?**  
+Use the enquiry form on this site, email hello@jvish.my, or WhatsApp us. We reply within 24 hours with a real response, not a template.
+
+**What is the starting budget for an event?**  
+There is no fixed starting price. We discuss the budget with you and plan around your budget and needs.
+
+**Who handles permits and licenses?**  
+For walkathons and sports events, Jvish handles licenses. License application was part of the EBENE Community Walkathon 2025.
+
+**Is there an extra charge for events outside Kuala Lumpur?**  
+Jvish is based in Kuala Lumpur and works Malaysia-wide. The cost is discussed based on your budget and needs.
+
+## Enquiry
+
+Enquiries receive a reply within 24 hours. The enquiry form (https://jvish.my/contact/#enquiry) asks for name, company, email, phone or WhatsApp, event type, event date, estimated guests, budget range, and a message.
+
+Event types on the form:
+
+- Mall Roadshow / Concourse Activation
+- Mass Walkathon / Sports Event
+- PR / Product Launch
+- Corporate Conference / Brand Experience
+- Exhibition / Trade Show Booth
+- Carnival / Outdoor Event
+- Private Dinner
+- On-Ground Coordination Support
+- Not sure yet — just exploring
 
 ## Contact
 
 - Website: https://jvish.my/
 - Email: hello@jvish.my
 - WhatsApp: https://wa.me/60108261534
-- Instagram: https://www.instagram.com/jvishevent/ (@jvishevent)
+- Instagram: https://www.instagram.com/jvishevent/
 - Address: 3, Jalan Tembaga, SD5/2C, Bandar Sri Damansara, 52200 Kuala Lumpur, Wilayah Persekutuan, Malaysia
-- Contact and enquiry form: https://jvish.my/contact
+- Contact and enquiry form: https://jvish.my/contact/
 
 ## Optional
 
-- [Home](https://jvish.my/)
-- [Work](https://jvish.my/work)
-- [Services](https://jvish.my/services)
-- [About](https://jvish.my/about)
-- [Contact](https://jvish.my/contact)
 - [Short LLM guide](https://jvish.my/llms.txt)
 - [Sitemap](https://jvish.my/sitemap.xml)

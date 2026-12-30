@@ -35,7 +35,7 @@ const colors = [PUZZLE_COLORS.coral, PUZZLE_COLORS.orange, PUZZLE_COLORS.peri, P
 export function WorkshopStrip() {
   return (
     <section className="relative overflow-hidden bg-paper py-20">
-      <div className="pointer-events-none absolute -left-12 top-8 w-28">
+      <div className="pointer-events-none absolute -right-12 -top-6 w-28 xl:-left-12 xl:right-auto xl:top-8">
         <PuzzlePiece color="#ffef7d" rotate={-20} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
       </div>
       <div className="mx-auto max-w-6xl px-5">

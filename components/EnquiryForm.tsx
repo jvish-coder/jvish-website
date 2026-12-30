@@ -97,7 +97,7 @@ export function EnquiryForm({
     return (
       <div className="border border-line bg-white p-6 md:p-8" role="status" aria-live="polite">
         <p className="font-display text-2xl font-extrabold leading-snug tracking-[-0.03em] md:text-3xl">
-          Thanks! Joey or Jinny will get back to you within 1 working day.
+          Thanks! Joey or Jinny will get back to you within 24 hours.
         </p>
       </div>
     );

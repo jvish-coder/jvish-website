@@ -516,7 +516,7 @@ export const seedServices: ServiceItem[] = [
     slug: "mass-walkathons-sports-events",
     tagline: "Crowd flow, route, recovery, and flag-off — directed on the ground.",
     description:
-      "From community walkathons to finish-line sports activations, Jvish handles licenses, structures, route signage, participant mechanics, recovery zones, and live event direction. Verified work includes FitArch Walkathon 2026 at Dataran DBKL and EBENE's finish-line zone for The IHH Sky Race 2026.",
+      "From community walkathons to finish-line sports activations, Jvish handles licenses, structures, route signage, participant mechanics, recovery zones, and live event direction. Recent work includes FitArch Walkathon 2026 at Dataran DBKL and EBENE's finish-line zone for The IHH Sky Race 2026.",
     deliverables: [
       "License application and route planning",
       "Flag-off and crowd direction",
@@ -531,7 +531,7 @@ export const seedServices: ServiceItem[] = [
     slug: "pr-product-launches",
     tagline: "A launch room, a stage, and a story the press and guests can walk into.",
     description:
-      "Jvish produces PR and product launches with fabricated backdrops, AV, stage, sampling, and celebrity or guest handling. Recent verified launches include EBENE's CNY consumer roadshow, Syahirah Malaysia, and Goldbell Equipment.",
+      "Jvish produces PR and product launches with fabricated backdrops, AV, stage, sampling, and celebrity or guest handling. Recent launches include EBENE's CNY consumer roadshow, Syahirah Malaysia, and Goldbell Equipment.",
     deliverables: [
       "Launch concept and guest journey",
       "Backdrop fabrication and decor",
@@ -574,7 +574,7 @@ export const seedFaqs: FaqItem[] = [
   {
     question: "Where does Jvish work — Kuala Lumpur only, or across Malaysia?",
     answer:
-      "Jvish is based in Kuala Lumpur, at Bandar Sri Damansara, and executes events Malaysia-wide. Verified venues include 1 Utama, Dataran DBKL, Stadium Merdeka, Merdeka 118, Sunway Velocity Mall, and Pavilion Bukit Jalil Mall.",
+      "Jvish is based in Kuala Lumpur, at Bandar Sri Damansara, and executes events Malaysia-wide. Recent venues include 1 Utama, Dataran DBKL, Stadium Merdeka, Merdeka 118, Sunway Velocity Mall, and Pavilion Bukit Jalil Mall.",
     sortOrder: 3,
   },
   {
@@ -586,8 +586,29 @@ export const seedFaqs: FaqItem[] = [
   {
     question: "How do I request a quote from Jvish?",
     answer:
-      "Use the enquiry form on this site, email hello@jvish.my, or WhatsApp us. We reply within 1 working day with a real response, not a template.",
+      "Use the enquiry form on this site, email hello@jvish.my, or WhatsApp us. We reply within 24 hours with a real response, not a template.",
     sortOrder: 5,
+  },
+];
+
+export const addedFaqs: FaqItem[] = [
+  {
+    question: "What is the starting budget for an event?",
+    answer:
+      "There is no fixed starting price. We discuss the budget with you and plan around your budget and needs.",
+    sortOrder: 6,
+  },
+  {
+    question: "Who handles permits and licenses?",
+    answer:
+      "For walkathons and sports events, Jvish handles licenses. License application was part of the EBENE Community Walkathon 2025.",
+    sortOrder: 7,
+  },
+  {
+    question: "Is there an extra charge for events outside Kuala Lumpur?",
+    answer:
+      "Jvish is based in Kuala Lumpur and works Malaysia-wide. The cost is discussed based on your budget and needs.",
+    sortOrder: 8,
   },
 ];
 

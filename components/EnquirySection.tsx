@@ -16,7 +16,7 @@ export function EnquirySection() {
             Tell us about your event
           </h2>
           <p className="mt-4 max-w-md leading-7 text-muted">
-            Share the format, date, guest count, and budget. Joey or Jinny will reply within 1 working day.
+            Share the format, date, guest count, and budget. Joey or Jinny will reply within 24 hours.
           </p>
         </div>
         <EnquiryForm />

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { COMPANY, OG_IMAGE_ALT, OG_IMAGE_PATH, SITE_URL } from "@/lib/site";
-import type { EventItem, FaqItem, SiteSettings } from "@/lib/types";
+import type { EventItem, FaqItem, ServiceItem, SiteSettings } from "@/lib/types";
 
 export function pageMetadata({
   title,
@@ -123,30 +123,78 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
   };
 }
 
+// CMS images arrive as full addresses; local images are paths on this site.
+function absoluteUrl(src: string) {
+  return /^https?:\/\//.test(src) ? src : `${SITE_URL}${src}`;
+}
+
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+
+function isoMonth(name: string, year: string) {
+  const index = MONTHS.indexOf(name.slice(0, 3).toLowerCase());
+  return index < 0 ? undefined : `${year}-${String(index + 1).padStart(2, "0")}`;
+}
+
+// Only what the published date label says: "November 2026", "Sep–Oct 2026" or "12 March 2027".
+// Anything else gives no dates, so no Event data is written.
+function publishedDates(label?: string): { startDate: string; endDate?: string } | null {
+  const text = label?.trim() ?? "";
+  const day = text.match(/^(\d{1,2}) ([A-Za-z]+) (\d{4})$/);
+  if (day) {
+    const month = isoMonth(day[2], day[3]);
+    return month ? { startDate: `${month}-${day[1].padStart(2, "0")}` } : null;
+  }
+  const months = text.match(/^([A-Za-z]+)(?:\s*[–-]\s*([A-Za-z]+))? (\d{4})$/);
+  if (!months) return null;
+  const startDate = isoMonth(months[1], months[3]);
+  if (!startDate) return null;
+  if (!months[2]) return { startDate };
+  const endDate = isoMonth(months[2], months[3]);
+  return endDate ? { startDate, endDate } : null;
+}
+
 export function eventJsonLd(event: EventItem) {
+  const work = {
+    "@type": "CreativeWork",
+    name: `${event.client} — ${event.title}`,
+    description: event.summary,
+    image: absoluteUrl(event.heroImage.src),
+    creator: { "@id": `${SITE_URL}/#organization` },
+    about: event.client,
+  };
+  const dates = publishedDates(event.dateLabel);
+
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CreativeWork",
-        name: `${event.client} — ${event.title}`,
-        description: event.summary,
-        image: `${SITE_URL}${event.heroImage.src}`,
-        creator: { "@id": `${SITE_URL}/#organization` },
-        about: event.client,
-      },
-      {
-        "@type": "Event",
-        name: `${event.client} — ${event.title}`,
-        description: event.summary,
-        image: `${SITE_URL}${event.heroImage.src}`,
-        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-        eventStatus: "https://schema.org/EventScheduled",
-        location: event.venue
-          ? { "@type": "Place", name: event.venue, address: "Malaysia" }
-          : { "@type": "Place", name: "Malaysia" },
-        organizer: { "@id": `${SITE_URL}/#organization` },
-      },
-    ],
+    "@graph": dates
+      ? [
+          work,
+          {
+            "@type": "Event",
+            name: `${event.client} — ${event.title}`,
+            description: event.summary,
+            image: absoluteUrl(event.heroImage.src),
+            ...dates,
+            eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+            location: event.venue
+              ? { "@type": "Place", name: event.venue, address: "Malaysia" }
+              : { "@type": "Place", name: "Malaysia" },
+            organizer: { "@id": `${SITE_URL}/#organization` },
+          },
+        ]
+      : [work],
+  };
+}
+
+export function serviceJsonLd(service: ServiceItem) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.title,
+    serviceType: service.title,
+    description: service.description,
+    url: `${SITE_URL}/services/${service.slug}/`,
+    provider: { "@id": `${SITE_URL}/#organization` },
+    areaServed: { "@type": "Country", name: "Malaysia" },
   };
 }

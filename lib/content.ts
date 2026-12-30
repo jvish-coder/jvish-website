@@ -1,6 +1,7 @@
 import { sanityClient } from "@/sanity/lib/client";
 import { isSanityConfigured } from "@/sanity/env";
 import {
+  addedFaqs,
   seedEvents,
   seedFaqs,
   seedServices,
@@ -94,6 +95,16 @@ async function fetchSanity<T>(query: string): Promise<T | null> {
   }
 }
 
+// Text in the CMS can still carry the earlier wording: "Verified work" reads oddly
+// to a customer, and the reply time is 24 hours everywhere.
+function currentWording(text: string) {
+  return text
+    .replace(/\bVerified work\b/g, "Recent work")
+    .replace(/\bRecent verified launches\b/g, "Recent launches")
+    .replace(/\bVerified venues\b/g, "Recent venues")
+    .replace(/\bwithin 1 working day\b/g, "within 24 hours");
+}
+
 export async function getSiteSettings(): Promise<SiteSettings> {
   const remote = await fetchSanity<Partial<SiteSettings>>(settingsQuery);
   if (!remote?.companyName) return seedSettings;
@@ -159,12 +170,21 @@ export async function getEventBySlug(slug: string): Promise<EventItem | undefine
 
 export async function getServices(): Promise<ServiceItem[]> {
   const remote = await fetchSanity<ServiceItem[]>(serviceQuery);
-  return remote?.length ? remote : seedServices;
+  return (remote?.length ? remote : seedServices).map((service) => ({
+    ...service,
+    description: currentWording(service.description),
+  }));
 }
 
 export async function getFaqs(): Promise<FaqItem[]> {
   const remote = await fetchSanity<FaqItem[]>(faqQuery);
-  return remote?.length ? remote : seedFaqs;
+  const faqs = remote?.length ? remote : seedFaqs;
+  // Shown until the CMS holds a question with the same wording.
+  const extra = addedFaqs.filter((added) => !faqs.some((faq) => faq.question === added.question));
+  return [...faqs, ...extra].map((faq) => ({
+    ...faq,
+    answer: currentWording(faq.answer),
+  }));
 }
 
 export function relatedEvents(events: EventItem[], current: EventItem, limit = 3) {

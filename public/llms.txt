@@ -1,8 +1,8 @@
 # Jvish Sdn Bhd
 
-> Event management and brand activation agency in Kuala Lumpur, Malaysia. Jvish plans, fabricates, and executes events in-house — roadshows, brand activations, PR launches, exhibitions, carnivals, and more. Founder-led. One team. Zero handoffs.
+> Jvish is an event management and brand activation agency in Kuala Lumpur that builds booths and stages in its own workshop. Founders Joey Ong and Jinny Liu run events on the ground, anywhere in Malaysia.
 
-Jvish Sdn Bhd is a KL-based event production company. The team coordinates the brief and physically builds booths, signage, stage sets, and branded installations in its own workshop, then runs the event on the ground.
+Headline on the site: "We piece it together. In person."
 
 - Website: https://jvish.my/
 - Email: hello@jvish.my
@@ -11,15 +11,14 @@ Jvish Sdn Bhd is a KL-based event production company. The team coordinates the b
 - Address: 3, Jalan Tembaga, SD5/2C, Bandar Sri Damansara, 52200 Kuala Lumpur, Wilayah Persekutuan, Malaysia
 - Coverage: Kuala Lumpur based, Malaysia-wide execution
 
-## Services and formats
+## Services
 
-- Brand activations and mall roadshows
-- PR launches and product launches
-- Exhibition and trade-show booths
-- Carnivals, walkathons, and outdoor events
-- Corporate events, gala dinners, competitions, and private dinners
-- In-house fabrication of booths, stages, signage, and branded structures
-- On-ground coordination support
+- [Mall Roadshows & Concourse Activations](https://jvish.my/services/mall-roadshows-concourse-activations/): High-traffic retail floors, built to convert attention into a brand moment.
+- [Mass Walkathons & Sports Events](https://jvish.my/services/mass-walkathons-sports-events/): Crowd flow, route, recovery, and flag-off — directed on the ground.
+- [PR & Product Launches](https://jvish.my/services/pr-product-launches/): A launch room, a stage, and a story the press and guests can walk into.
+- [Corporate Conferences & Brand Experiences](https://jvish.my/services/corporate-conferences-brand-experiences/): From private dinners to brand experiences, founders stay on the floor.
+
+Jvish also covers exhibition booths, carnivals, gala dinners, competitions, private dinners, in-house fabrication, and selected on-ground coordination.
 
 ## How a project runs
 
@@ -32,9 +31,9 @@ Seven steps: Discovery, Concept, Proposal, Build, Execution, Wrap-Up, Debrief. B
 
 ## Key pages
 
-- [Home](https://jvish.my/): positioning, work, process, FAQ, and enquiry form
-- [Work](https://jvish.my/work): verified portfolio
-- [Services](https://jvish.my/services): capabilities and fabrication
-- [About](https://jvish.my/about): founders, process, and coverage
-- [Contact](https://jvish.my/contact): enquiry form, WhatsApp, email, and Instagram
-- [Full site guide](https://jvish.my/llms-full.txt): services, portfolio, process, and contact details
+- [Home](https://jvish.my/): what Jvish does, recent work, highlight reel, process, services, FAQ, and enquiry form
+- [Work](https://jvish.my/work/): twelve projects
+- [Services](https://jvish.my/services/): the four services and the workshop
+- [About](https://jvish.my/about/): founders, process, and coverage
+- [Contact](https://jvish.my/contact/): enquiry form, WhatsApp, email, and Instagram
+- [Full site guide](https://jvish.my/llms-full.txt): services, projects, process, FAQ, and contact details

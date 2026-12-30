@@ -37,7 +37,7 @@ export default async function ServicesPage() {
             Jvish is based in Kuala Lumpur and executes Malaysia-wide, including Klang Valley floors such as 1 Utama, public sites such as Dataran DBKL, and Stadium Merdeka.
           </p>
           <div className="mt-12">
-            <ServicesBento services={services} />
+            <ServicesBento services={services} showAllLink={false} />
           </div>
         </div>
       </section>

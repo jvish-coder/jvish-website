@@ -12,7 +12,13 @@ const edgeSets = [
 ] as const;
 const rotations = [-18, 16, -14, 20];
 
-export function ServicesBento({ services }: { services: ServiceItem[] }) {
+export function ServicesBento({
+  services,
+  showAllLink = true,
+}: {
+  services: ServiceItem[];
+  showAllLink?: boolean;
+}) {
   return (
     <div>
       <div className="grid gap-6 md:grid-cols-2">
@@ -36,10 +42,16 @@ export function ServicesBento({ services }: { services: ServiceItem[] }) {
                 {String(index + 1).padStart(2, "0")}
               </p>
               <h3 className="mt-3 max-w-[18rem] font-display text-3xl font-extrabold leading-[0.95] tracking-[-0.04em] text-ink md:text-4xl">
-                {service.title}
+                <Link href={`/services/${service.slug}`}>{service.title}</Link>
               </h3>
               <p className="mt-4 max-w-[22rem] text-sm font-semibold leading-6 text-ink">{service.tagline}</p>
               <p className="mt-3 max-w-[16.5rem] text-sm leading-6 text-muted md:max-w-[18rem]">{service.description}</p>
+              <Link
+                href={`/services/${service.slug}`}
+                className="mt-4 self-start font-editorial text-sm font-bold text-ink underline decoration-warm-yellow decoration-2 underline-offset-4"
+              >
+                About this service
+              </Link>
             </div>
           </article>
         ))}
@@ -48,9 +60,11 @@ export function ServicesBento({ services }: { services: ServiceItem[] }) {
         <p className="max-w-2xl text-sm leading-6 text-muted">
           Jvish also covers exhibition booths, carnivals, gala dinners, competitions, private dinners, in-house fabrication, and selected on-ground coordination.
         </p>
-        <Link href="/services" className="font-editorial text-sm font-bold text-ink underline decoration-warm-yellow decoration-2 underline-offset-4">
-          See all capabilities
-        </Link>
+        {showAllLink ? (
+          <Link href="/services" className="font-editorial text-sm font-bold text-ink underline decoration-warm-yellow decoration-2 underline-offset-4">
+            See all capabilities
+          </Link>
+        ) : null}
       </div>
     </div>
   );

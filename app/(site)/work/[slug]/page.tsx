@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { SiteImage } from "@/components/SiteImage";
-import { getEventBySlug, getEvents, relatedEvents } from "@/lib/content";
+import { getEventBySlug, getEvents, getServices, relatedEvents } from "@/lib/content";
+import { servicesForEvent } from "@/lib/service-pages";
 import { breadcrumbJsonLd, eventJsonLd, pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -38,6 +39,7 @@ export default async function CaseStudyPage({
   if (!event) notFound();
   const events = await getEvents();
   const related = relatedEvents(events, event);
+  const services = servicesForEvent(await getServices(), event);
 
   return (
     <article>
@@ -70,10 +72,10 @@ export default async function CaseStudyPage({
         <dl className="mt-8 grid gap-6 border-y border-line py-6 md:grid-cols-4">
           {[
             ["Client", event.client],
-            ["Date", event.dateLabel || "Shared on brief"],
-            ["Venue", event.venue || "Malaysia"],
+            ["Date", event.dateLabel],
+            ["Venue", event.venue],
             ["Category", event.categoryLabel],
-          ].map(([label, value]) => (
+          ].filter(([, value]) => value).map(([label, value]) => (
             <div key={label}>
               <dt className="font-editorial text-xs uppercase tracking-[0.16em] text-muted">{label}</dt>
               <dd className="mt-2 text-sm">{value}</dd>
@@ -105,6 +107,19 @@ export default async function CaseStudyPage({
             {event.deliverables.map((item) => (
               <li key={item} className="border-b border-line py-2 text-sm text-muted">
                 {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 font-editorial text-xs uppercase tracking-[0.16em] text-muted">Service</p>
+          <ul className="mt-2 space-y-1">
+            {services.map((service) => (
+              <li key={service.slug}>
+                <Link
+                  href={`/services/${service.slug}`}
+                  className="text-sm font-semibold text-ink underline decoration-warm-yellow decoration-2 underline-offset-4"
+                >
+                  {service.title}
+                </Link>
               </li>
             ))}
           </ul>

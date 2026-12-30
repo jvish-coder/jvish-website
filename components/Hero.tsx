@@ -69,7 +69,7 @@ export function Hero() {
             We piece it together. <span className="marker">In person.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-7 text-muted md:text-lg">
-            Joey Ong and Jinny Liu piece strategy, logistics, and creativity together, fabricate in Jvish&apos;s own workshop, and run the event on the ground in Kuala Lumpur and across Malaysia.
+            Jvish is an event management and brand activation agency in Kuala Lumpur that builds booths and stages in its own workshop. Joey Ong and Jinny Liu piece strategy, logistics, and creativity together and run your event on the ground, anywhere in Malaysia.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

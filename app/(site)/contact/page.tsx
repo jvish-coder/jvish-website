@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Tell Jvish about your event. Send an enquiry to Joey Ong and Jinny Liu, or reach them on WhatsApp, email, or Instagram. Replies within 1 working day.",
+    "Tell Jvish about your event. Send an enquiry to Joey Ong and Jinny Liu, or reach them on WhatsApp, email, or Instagram. Replies within 24 hours.",
   path: "/contact",
 });
 
