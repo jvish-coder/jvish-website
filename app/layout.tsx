@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     images: [OG_IMAGE_PATH],
   },
+  verification: { google: "e3ohTG196Axe_ddZJA4mo_XE8e1rZSZ6WBbK5G2S4Rk" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
