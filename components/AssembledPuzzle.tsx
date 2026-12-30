@@ -2,14 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useId, useState } from "react";
-import { assembledEdges, PUZZLE_CELL } from "@/lib/assembled-puzzle";
-import { puzzlePath } from "@/lib/puzzle";
-
-export type AssembledPiece = {
-  src: string;
-  alt: string;
-  videoSrc?: { webm?: string; mp4: string };
-};
+import { HERO_PIECES, HERO_VIEWBOX, heroPiecePath } from "@/lib/hero-puzzle";
 
 type NetworkInformation = {
   saveData?: boolean;
@@ -24,22 +17,15 @@ function connectionAllowsVideo() {
 }
 
 export function AssembledPuzzle({
-  pieces,
-  cols,
   label,
   prioritySrc,
   className = "",
 }: {
-  pieces: AssembledPiece[];
-  cols: number;
   label: string;
   prioritySrc?: string;
   className?: string;
 }) {
   const uid = useId().replace(/:/g, "");
-  const rows = Math.ceil(pieces.length / cols);
-  const width = cols * PUZZLE_CELL;
-  const height = rows * PUZZLE_CELL;
   const [playVideo, setPlayVideo] = useState(false);
 
   useEffect(() => {
@@ -76,62 +62,53 @@ export function AssembledPuzzle({
           className="assembled-puzzle-lcp"
         />
       ) : null}
-      <svg
-        viewBox={`0 0 ${width} ${height}`}
-        className="assembled-puzzle-board"
-        role="img"
-        aria-label={label}
-      >
+      <svg viewBox={HERO_VIEWBOX} className="assembled-puzzle-board" role="img" aria-label={label}>
         <defs>
-          {pieces.map((piece, index) => {
-            const row = Math.floor(index / cols);
-            const col = index % cols;
-            const path = puzzlePath(assembledEdges(row, col, rows, cols));
-            return (
-              <clipPath key={piece.src} id={`${uid}-${index}`} clipPathUnits="userSpaceOnUse">
-                <path d={path} transform={`translate(${col * PUZZLE_CELL} ${row * PUZZLE_CELL})`} />
-              </clipPath>
-            );
-          })}
+          {HERO_PIECES.map((piece) => (
+            <clipPath key={piece.id} id={`${uid}-${piece.id}`} clipPathUnits="userSpaceOnUse">
+              <path d={heroPiecePath(piece, HERO_PIECES)} />
+            </clipPath>
+          ))}
         </defs>
-        {pieces.map((piece, index) => {
-          const row = Math.floor(index / cols);
-          const col = index % cols;
-          const x = col * PUZZLE_CELL;
-          const y = row * PUZZLE_CELL;
-          const path = puzzlePath(assembledEdges(row, col, rows, cols));
-          const showVideo = Boolean(piece.videoSrc && playVideo);
+        {HERO_PIECES.map((piece, index) => {
+          const path = heroPiecePath(piece, HERO_PIECES);
+          const lifted = Boolean(piece.lift);
+          const pad = 36;
           return (
             <g
-              key={piece.src}
-              className="puzzle-snap"
+              key={piece.id}
+              className={`puzzle-snap hero-piece ${lifted ? "hero-piece-lifted" : ""}`}
               style={{
-                animationDelay: `${index * 45}ms`,
-                ["--sx" as string]: `${(col - (cols - 1) / 2) * 10}px`,
-                ["--sy" as string]: `${(row - (rows - 1) / 2) * 8}px`,
+                animationDelay: `${index * 40}ms`,
+                ["--sx" as string]: `${((index % 3) - 1) * 8}px`,
+                ["--sy" as string]: `${lifted ? -10 : 10}px`,
               }}
             >
-              <image
-                href={piece.src}
-                x={x - 40}
-                y={y - 40}
-                width={PUZZLE_CELL + 80}
-                height={PUZZLE_CELL + 80}
-                preserveAspectRatio="xMidYMid slice"
-                clipPath={`url(#${uid}-${index})`}
-              />
-              {showVideo && piece.videoSrc ? (
+              {piece.src ? (
+                <image
+                  href={piece.src}
+                  x={piece.x - pad}
+                  y={piece.y - pad}
+                  width={piece.w + pad * 2}
+                  height={piece.h + pad * 2}
+                  preserveAspectRatio={piece.imageAnchor || "xMidYMid slice"}
+                  clipPath={`url(#${uid}-${piece.id})`}
+                />
+              ) : (
+                <path d={path} fill={piece.color} />
+              )}
+              {piece.video && playVideo ? (
                 <foreignObject
-                  x={x - 40}
-                  y={y - 40}
-                  width={PUZZLE_CELL + 80}
-                  height={PUZZLE_CELL + 80}
-                  clipPath={`url(#${uid}-${index})`}
+                  x={piece.x - pad}
+                  y={piece.y - pad}
+                  width={piece.w + pad * 2}
+                  height={piece.h + pad * 2}
+                  clipPath={`url(#${uid}-${piece.id})`}
                 >
                   <video
                     className="assembled-puzzle-video"
-                    width={PUZZLE_CELL + 80}
-                    height={PUZZLE_CELL + 80}
+                    width={piece.w + pad * 2}
+                    height={piece.h + pad * 2}
                     autoPlay
                     muted
                     loop
@@ -140,19 +117,12 @@ export function AssembledPuzzle({
                     poster={piece.src}
                     aria-hidden="true"
                   >
-                    {piece.videoSrc.webm ? <source src={piece.videoSrc.webm} type="video/webm" /> : null}
-                    <source src={piece.videoSrc.mp4} type="video/mp4" />
+                    <source src="/videos/jvish-hero-loop-v3.webm" type="video/webm" />
+                    <source src="/videos/jvish-hero-loop-v3.mp4" type="video/mp4" />
                   </video>
                 </foreignObject>
               ) : null}
-              <path
-                d={path}
-                transform={`translate(${x} ${y})`}
-                fill="none"
-                stroke="rgba(20,20,20,0.42)"
-                strokeWidth={1.15}
-                strokeLinejoin="round"
-              />
+              <path d={path} fill="none" stroke="rgba(20,20,20,0.38)" strokeWidth={1.2} strokeLinejoin="round" />
             </g>
           );
         })}

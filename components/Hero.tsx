@@ -4,49 +4,6 @@ import { GutterPiece } from "@/components/GutterPiece";
 
 const HERO_POSTER = "/videos/jvish-hero-poster-v3.jpg";
 
-const pieces = [
-  {
-    src: "/images/fitarch-walkathon-2026.jpg",
-    alt: "FitArch Walkathon 2026 participants at Dataran DBKL",
-  },
-  {
-    src: HERO_POSTER,
-    alt: "Jvish crew building event sets, from empty halls to finished activations",
-    videoSrc: {
-      webm: "/videos/jvish-hero-loop-v3.webm",
-      mp4: "/videos/jvish-hero-loop-v3.mp4",
-    },
-  },
-  {
-    src: "/images/ginvera-reset-movement-2026.jpg",
-    alt: "Ginvera World Spa and Guardian Reset Movement activation",
-  },
-  {
-    src: "/images/event-01.jpeg",
-    alt: "EBENE Bio-Ray Healthcare CNY PR Launch at Sunway Velocity Mall",
-  },
-  {
-    src: "/images/founders.jpeg",
-    alt: "Joey Ong and Jinny Liu, co-founders of Jvish, on site at the Syahirah launch",
-  },
-  {
-    src: "/images/ebene-sky-race-2026.jpg",
-    alt: "EBENE finish-line zone at The IHH Sky Race 2026",
-  },
-  {
-    src: "/images/event-02.jpeg",
-    alt: "Goldbell Equipment forklift brand launch event produced by Jvish",
-  },
-  {
-    src: "/images/event-03.jpg",
-    alt: "Syahirah Malaysia PR launch and roadshow produced by Jvish",
-  },
-  {
-    src: "/images/event-04.jpeg",
-    alt: "BIMAGE Consulting exhibition booth fabricated and installed by Jvish",
-  },
-];
-
 export function Hero() {
   return (
     <section className="relative overflow-x-clip band-paper puzzle-texture pb-16 md:pb-0">
@@ -73,8 +30,6 @@ export function Hero() {
           </div>
         </div>
         <AssembledPuzzle
-          pieces={pieces}
-          cols={3}
           prioritySrc={HERO_POSTER}
           label="A finished puzzle of Jvish events, with Joey Ong and Jinny Liu in the centre piece"
           className="w-full"
