@@ -21,6 +21,7 @@ export function WorkGrid({
     () => (filter === "all" ? events : events.filter((event) => event.category === filter)),
     [events, filter],
   );
+  const featureFirst = showFilters;
 
   return (
     <div>
@@ -49,16 +50,16 @@ export function WorkGrid({
           <Link
             key={event.slug}
             href={`/work/${event.slug}`}
-            className={`puzzle-card group block p-3 ${index === 0 ? "md:col-span-2" : ""}`}
+            className={`puzzle-card group block p-3 ${featureFirst && index === 0 ? "md:col-span-2" : ""}`}
             style={{ ["--tab" as string]: colors[index % colors.length] }}
           >
-            <div className={`relative overflow-hidden ${index === 0 ? "aspect-[16/8]" : "aspect-[4/3]"}`}>
+            <div className={`relative overflow-hidden ${featureFirst && index === 0 ? "aspect-[16/8]" : "aspect-[4/3]"}`}>
               <SiteImage
                 src={event.heroImage.src}
                 alt={event.heroImage.alt}
                 fill
                 className="photo-zoom object-cover"
-                sizes={index === 0 ? "100vw" : "(max-width: 768px) 100vw, 50vw"}
+                sizes={featureFirst && index === 0 ? "100vw" : "(max-width: 768px) 100vw, 50vw"}
               />
             </div>
             <p className={`sticker mt-4 ${stickerTones[index % stickerTones.length]}`} style={{ transform: `rotate(${index % 2 === 0 ? -2 : 2}deg)` }}>
