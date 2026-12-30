@@ -1,9 +1,19 @@
 import { writeFileSync } from "node:fs";
 
-const COLS = 2;
-const ROWS = 2;
-const WIDTH = 1440;
-const HEIGHT = 960;
+const COLS = 6;
+const ROWS = 4;
+const WIDTH = 720;
+const HEIGHT = 480;
+
+// Same-hue strokes at about 5% contrast against each section colour.
+const TONES = {
+  paper: "#f1efeb",
+  yellow: "#f9ea7a",
+  peri: "#bbc0f9",
+  peach: "#f9d3c7",
+  coral: "#18b3a2",
+  orange: "#f98940",
+};
 
 function mulberry32(seed) {
   return function rand() {
@@ -18,7 +28,7 @@ function mulberry32(seed) {
 const rand = mulberry32(20261230);
 
 function stops(count, total) {
-  const weights = Array.from({ length: count }, () => 0.82 + rand() * 0.36);
+  const weights = Array.from({ length: count }, () => 0.68 + rand() * 0.7);
   const sum = weights.reduce((a, b) => a + b, 0);
   const edges = [0];
   let cursor = 0;
@@ -36,7 +46,7 @@ const ys = stops(ROWS, HEIGHT);
 function seamSpec(index, span, count) {
   const wrapped = index % count;
   const flip = (wrapped + span * 3) % 2 === 0 ? 1 : -1;
-  const size = 54 + ((wrapped * 2 + span) % 3) * 8;
+  const size = 13 + ((wrapped * 2 + span) % 4) * 1.7;
   const shift = ((wrapped * 5 + span * 2) % 7) - 3;
   return { flip, size, shift };
 }
@@ -49,10 +59,10 @@ function knob(x1, y1, x2, y2, flip, size, shift) {
   const uy = dy / len;
   const px = -uy * flip;
   const py = ux * flip;
-  const radius = Math.min(size, len * 0.14);
+  const radius = Math.min(size, len * 0.16);
   const reach = radius * 1.05;
-  const maxShift = Math.max(0, len / 2 - reach - 28);
-  const mid = len / 2 + Math.max(-maxShift, Math.min(maxShift, shift * 6));
+  const maxShift = Math.max(0, len / 2 - reach - 8);
+  const mid = len / 2 + Math.max(-maxShift, Math.min(maxShift, shift));
   const at = (along, perp) => ({
     x: x1 + ux * along + px * perp,
     y: y1 + uy * along + py * perp,
@@ -106,15 +116,17 @@ for (const d of paths) {
   wrapped.push(`<path d="${d}" transform="translate(0 ${-HEIGHT})"/>`);
 }
 
-const svg = `<?xml version="1.0" encoding="UTF-8"?>
+for (const [name, stroke] of Object.entries(TONES)) {
+  const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" fill="none">
-  <g fill="none" stroke="#141414" stroke-opacity="0.5" stroke-width="1.35" stroke-dasharray="2.4 7.2" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="${stroke}" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
     ${wrapped.join("\n    ")}
   </g>
 </svg>
 `;
+  writeFileSync(new URL(`../public/images/puzzle-${name}.svg`, import.meta.url), svg);
+}
 
-writeFileSync(new URL("../public/images/puzzle-surface.svg", import.meta.url), svg);
-console.log("wrote puzzle-surface.svg", paths.length, "seams");
+console.log("wrote tone-on-tone puzzle tiles", paths.length, "seams");
 console.log("cols", xs.map((n) => n.toFixed(1)).join(" "));
 console.log("rows", ys.map((n) => n.toFixed(1)).join(" "));

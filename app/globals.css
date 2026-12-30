@@ -67,16 +67,26 @@ body {
 .band-orange { background-color: var(--orange); }
 
 .puzzle-texture {
-  background-image: url("/images/puzzle-surface.svg");
-  background-size: 1440px 960px;
+  background-image: url("/images/puzzle-paper.svg");
+  background-size: 720px 480px;
   background-repeat: repeat;
-  background-attachment: fixed;
   background-position: 0 0;
+}
+
+.band-paper.puzzle-texture { background-image: url("/images/puzzle-paper.svg"); }
+.band-yellow.puzzle-texture { background-image: url("/images/puzzle-yellow.svg"); }
+.band-peri.puzzle-texture { background-image: url("/images/puzzle-peri.svg"); }
+.band-peach.puzzle-texture { background-image: url("/images/puzzle-peach.svg"); }
+.band-coral.puzzle-texture { background-image: url("/images/puzzle-coral.svg"); }
+.band-orange.puzzle-texture { background-image: url("/images/puzzle-orange.svg"); }
+
+html[data-bg="clean"] .puzzle-texture {
+  background-image: none;
 }
 
 @media (max-width: 767px) {
   .puzzle-texture {
-    background-size: 980px 654px;
+    background-size: 480px 320px;
   }
 }
 
