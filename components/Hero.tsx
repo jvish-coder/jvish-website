@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PuzzleLoop } from "@/components/PuzzleLoop";
 import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { PUZZLE_PAIR_OFFSET, PUZZLE_PAIR_SIZE } from "@/lib/puzzle";
 
@@ -15,8 +16,8 @@ const pieces = [
     from: "-12deg",
   },
   {
-    src: "/images/fitarch-walkathon-2026.jpg",
-    alt: "FitArch Walkathon 2026 at Dataran DBKL",
+    src: "/videos/jvish-hero-poster-v3.jpg",
+    alt: "Jvish crew building event sets, from empty halls to finished activations",
     edges: { top: "blank", right: "tab", bottom: "tab", left: "blank" } as const,
     left: PUZZLE_PAIR_OFFSET,
     top: "0%",
@@ -24,6 +25,7 @@ const pieces = [
     dx: "46px",
     dy: "-22px",
     from: "10deg",
+    video: true,
   },
   {
     src: "/images/ginvera-reset-movement-2026.jpg",
@@ -100,13 +102,17 @@ export function Hero() {
                 ["--to-rotate" as string]: "0deg",
               }}
             >
-              <PuzzlePiece
-                imageSrc={piece.src}
-                imageAlt={piece.alt}
-                edges={piece.edges}
-                seam
-                className="block h-auto w-full"
-              />
+              {"video" in piece && piece.video ? (
+                <PuzzleLoop edges={piece.edges} poster={piece.src} label={piece.alt} />
+              ) : (
+                <PuzzlePiece
+                  imageSrc={piece.src}
+                  imageAlt={piece.alt}
+                  edges={piece.edges}
+                  seam
+                  className="block h-auto w-full"
+                />
+              )}
             </div>
           ))}
         </div>

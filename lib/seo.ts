@@ -84,6 +84,20 @@ export function organizationJsonLd(settings: SiteSettings) {
   };
 }
 
+export function highlightReelJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: "See us in action",
+    description:
+      "2026 in 66 seconds: from empty halls to finished experiences. Every set built by our own crew.",
+    thumbnailUrl: `${SITE_URL}/videos/jvish-highlight-reel-poster-v3.jpg`,
+    contentUrl: `${SITE_URL}/videos/jvish-highlight-reel-v3.mp4`,
+    uploadDate: "2026-12-30",
+    duration: "PT1M6S",
+  };
+}
+
 export function faqJsonLd(faqs: FaqItem[]) {
   return {
     "@context": "https://schema.org",

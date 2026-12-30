@@ -3,6 +3,7 @@ import { EnquirySection } from "@/components/EnquirySection";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { FoundersSection } from "@/components/FoundersSection";
 import { Hero } from "@/components/Hero";
+import { HighlightReel } from "@/components/HighlightReel";
 import { JsonLd } from "@/components/JsonLd";
 import { ProcessPuzzle } from "@/components/ProcessPuzzle";
 import { Reveal } from "@/components/Reveal";
@@ -11,7 +12,7 @@ import { TrustStrip } from "@/components/TrustStrip";
 import { WorkGrid } from "@/components/WorkGrid";
 import { WorkshopStrip } from "@/components/WorkshopStrip";
 import { getEvents, getFaqs, getServices } from "@/lib/content";
-import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, highlightReelJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = {
   ...pageMetadata({
@@ -36,6 +37,7 @@ export default async function HomePage() {
     <>
       <JsonLd data={faqJsonLd(faqs)} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
+      <JsonLd data={highlightReelJsonLd()} />
       <Hero />
       <TrustStrip />
       <Reveal>
@@ -56,6 +58,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+      <HighlightReel />
       <Reveal>
         <WorkshopStrip />
       </Reveal>
