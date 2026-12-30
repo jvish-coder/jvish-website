@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SectionEdge } from "@/components/SectionEdge";
-import { SiteImage } from "@/components/SiteImage";
+import { BrandLogo } from "@/components/BrandLogo";
 import { COMPANY } from "@/lib/site";
 
 export function Footer() {
@@ -15,13 +15,7 @@ export function Footer() {
       <SectionEdge fill="peri" />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-3">
         <div>
-          <SiteImage
-            src="/images/jvish-logo.png"
-            alt="Jvish"
-            width={148}
-            height={58}
-            className="h-8 w-auto"
-          />
+          <BrandLogo className="site-logo site-logo-footer" />
           <p className="mt-4 max-w-xs text-sm leading-6 text-ink">
             Event management, fabrication, and on-ground activation from Kuala Lumpur.
           </p>

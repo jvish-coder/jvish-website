@@ -12,13 +12,11 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 pb-16 pt-8 md:grid-cols-[0.92fr_1.08fr] md:pb-16 md:pt-14">
         <div className="relative z-10">
           <p className="font-editorial text-xs font-bold uppercase tracking-[0.16em] text-muted md:tracking-[0.18em]">
-            <span className="whitespace-nowrap">On{"\u2011"}ground activation</span>
-            <span aria-hidden="true"> · </span>
-            <span className="whitespace-nowrap">Ideation</span>
+            <span className="whitespace-nowrap">On{"\u2011"}ground activator</span>
             <span aria-hidden="true"> · </span>
             <span className="whitespace-nowrap">Event management</span>
             <span aria-hidden="true"> · </span>
-            <span className="whitespace-nowrap">Fabrication</span>
+            <span className="whitespace-nowrap">Event fabricator</span>
           </p>
           <h1 className="mt-5 max-w-xl font-display text-5xl font-extrabold leading-[0.92] tracking-[-0.05em] text-ink md:text-7xl">
             We piece it together. <span className="marker">In person.</span>

@@ -41,15 +41,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-MY" className={`${montserrat.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-paper text-ink">
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              'try{var h=new URLSearchParams(location.search).get("header");if(h==="stripe"||h==="yellow")document.documentElement.setAttribute("data-header",h)}catch(e){}',
-          }}
-        />
-        {children}
-      </body>
+      <body className="flex min-h-full flex-col bg-paper text-ink">{children}</body>
     </html>
   );
 }
