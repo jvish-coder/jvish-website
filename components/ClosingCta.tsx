@@ -6,7 +6,7 @@ import { SpeechBubble } from "@/components/SpeechBubble";
 
 export function ClosingCta() {
   return (
-    <section className="relative overflow-x-clip band-coral puzzle-texture py-20">
+    <section className="relative overflow-x-clip band-coral py-20">
       <SectionEdge fill="coral" />
       <GutterPiece side="left" color="#BFC5FF" rotate={-16} edges={{ top: "tab", right: "blank", bottom: "flat", left: "flat" }} />
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[0.9fr_1.1fr]">

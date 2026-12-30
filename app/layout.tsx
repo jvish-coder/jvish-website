@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
-import Script from "next/script";
-import { BackgroundVariant } from "@/components/BackgroundVariant";
 import { COMPANY, OG_IMAGE_ALT, OG_IMAGE_PATH, SITE_URL } from "@/lib/site";
 import "./globals.css";
-
-const defaultBackground =
-  process.env.NEXT_PUBLIC_BG_VARIANT === "clean" ? "clean" : "tone";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -21,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s · Jvish Sdn Bhd",
   },
   description:
-    "Jvish Sdn Bhd is Malaysia's event management and brand activation partner. We plan, fabricate, and run roadshows, launches, walkathons, and corporate experiences.",
+    "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
   applicationName: COMPANY.legalName,
   authors: [{ name: COMPANY.legalName }],
   alternates: {
@@ -45,31 +40,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en-MY"
-      className={`${montserrat.variable} h-full antialiased`}
-      data-bg={defaultBackground}
-    >
-      <body className="flex min-h-full flex-col bg-paper text-ink">
-        <Script id="bg-variant" strategy="beforeInteractive">{`
-          (function () {
-            try {
-              var params = new URLSearchParams(location.search);
-              var bg = (params.get("bg") || "").toLowerCase();
-              var variant = bg === "clean" || bg === "b" ? "clean" : bg === "tone" || bg === "a" ? "tone" : null;
-              if (!variant) {
-                var stored = sessionStorage.getItem("jvish-bg");
-                if (stored === "clean" || stored === "tone") variant = stored;
-              }
-              if (!variant) variant = ${JSON.stringify(defaultBackground)};
-              document.documentElement.setAttribute("data-bg", variant);
-              sessionStorage.setItem("jvish-bg", variant);
-            } catch (e) {}
-          })();
-        `}</Script>
-        <BackgroundVariant />
-        {children}
-      </body>
+    <html lang="en-MY" className={`${montserrat.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-paper text-ink">{children}</body>
     </html>
   );
 }

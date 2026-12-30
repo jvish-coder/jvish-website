@@ -16,7 +16,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <Analytics />
       <TrackingClicks />
       <Header />
-      <main className="band-paper puzzle-texture flex-1 pb-20">{children}</main>
+      <main className="band-paper flex-1 pb-20">{children}</main>
       <Footer />
       <WhatsAppFloat />
     </>

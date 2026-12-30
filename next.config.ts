@@ -10,7 +10,6 @@ const nextConfig: NextConfig = {
       process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "48dkmewt",
     NEXT_PUBLIC_SANITY_DATASET:
       process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
-    NEXT_PUBLIC_BG_VARIANT: process.env.NEXT_PUBLIC_BG_VARIANT || "tone",
   },
   images: {
     unoptimized: true,

@@ -34,7 +34,7 @@ const colors = [PUZZLE_COLORS.coral, PUZZLE_COLORS.orange, PUZZLE_COLORS.peri, P
 
 export function WorkshopStrip() {
   return (
-    <section className="relative band-yellow puzzle-texture py-20">
+    <section className="relative band-yellow py-20">
       <SectionEdge fill="yellow" />
       <div className="mx-auto max-w-6xl px-5">
         <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>

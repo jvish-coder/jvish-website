@@ -15,7 +15,7 @@ export default async function WorkPage() {
   const events = await getEvents();
 
   return (
-    <section className="relative overflow-x-clip band-peach puzzle-texture">
+    <section className="relative overflow-x-clip band-peach">
       <GutterPiece side="right" color="#FF8C42" rotate={16} edges={{ top: "blank", right: "flat", bottom: "tab", left: "tab" }} />
       <div className="mx-auto max-w-6xl px-5 py-16">
         <JsonLd

@@ -7,7 +7,7 @@ export function TrustStrip() {
   const loop = [...marks, ...marks];
 
   return (
-    <section className="relative band-yellow puzzle-texture py-12">
+    <section className="relative band-yellow py-12">
       <SectionEdge fill="yellow" />
       <p className="px-5 text-center font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink">
         Brands Jvish has delivered for

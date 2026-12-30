@@ -14,7 +14,7 @@ export const seedSettings: SiteSettings = {
   instagramUrl: "https://www.instagram.com/jvishevent/",
   heroHeadline: "We piece it together. In person.",
   heroSubheadline:
-    "Joey Ong and Jinny Liu piece strategy, logistics, and creativity together, fabricate in Jvish's own workshop, and run the event on the ground in Kuala Lumpur and across Malaysia.",
+    "Jvish is an event management and fabrication company in Kuala Lumpur. We coordinate your event end to end, build your booths and stages in our own workshop, and activate your brand on the ground, anywhere in Malaysia. Joey Ong and Jinny Liu lead every project themselves.",
 };
 
 export const seedBrands: BrandMark[] = [

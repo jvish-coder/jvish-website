@@ -60,7 +60,7 @@ export default async function CaseStudyPage({
           sizes="100vw"
         />
       </div>
-      <div className="band-peach puzzle-texture">
+      <div className="band-peach">
       <div className="mx-auto max-w-6xl px-5 py-12">
         <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
           {event.client}
@@ -81,7 +81,7 @@ export default async function CaseStudyPage({
         </dl>
       </div>
       </div>
-      <div className="band-paper puzzle-texture">
+      <div className="band-paper">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.2fr_0.8fr]">
         <div>
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Scope</h2>
@@ -131,7 +131,7 @@ export default async function CaseStudyPage({
         </aside>
       </div>
       </div>
-      <section className="band-yellow puzzle-texture py-16">
+      <section className="band-yellow py-16">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Related events</h2>
           <div className="mt-8 grid gap-8 md:grid-cols-3">

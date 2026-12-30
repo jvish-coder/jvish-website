@@ -1,11 +1,17 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { SectionEdge } from "@/components/SectionEdge";
 import { SiteImage } from "@/components/SiteImage";
 import { COMPANY } from "@/lib/site";
 
 export function Footer() {
+  const pathname = usePathname();
+  const attachedToEnquiry = pathname === "/" || pathname === "/contact" || pathname === "/contact/";
+
   return (
-    <footer className="relative mt-auto band-peri puzzle-texture text-ink">
+    <footer className={`relative mt-auto band-peri text-ink ${attachedToEnquiry ? "puzzle-texture" : ""}`}>
       <SectionEdge fill="peri" />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-3">
         <div>
@@ -17,7 +23,7 @@ export function Footer() {
             className="h-8 w-auto"
           />
           <p className="mt-4 max-w-xs text-sm leading-6 text-ink">
-            Founder-led event management and brand activation from Kuala Lumpur.
+            Event management, fabrication, and on-ground activation from Kuala Lumpur.
           </p>
         </div>
         <div className="text-sm leading-7 text-ink/80">

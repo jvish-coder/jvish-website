@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Jvish Sdn Bhd is a founder-led event management and brand activation agency in Kuala Lumpur. Joey Ong and Jinny Liu are on the ground at every event.",
+    "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
   path: "/about",
 });
 
@@ -22,7 +22,7 @@ export default function AboutPage() {
           { name: "About", path: "/about" },
         ])}
       />
-      <section className="relative overflow-x-clip band-paper puzzle-texture">
+      <section className="relative overflow-x-clip band-paper">
         <GutterPiece side="right" color="#19B8A6" rotate={14} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto max-w-6xl px-5 pb-6 pt-16">
           <p className="sticker" style={{ transform: "rotate(-2deg)" }}>About Jvish</p>
@@ -35,7 +35,7 @@ export default function AboutPage() {
         </div>
       </section>
       <FoundersSection />
-      <section className="relative band-yellow puzzle-texture py-16">
+      <section className="relative band-yellow py-16">
         <SectionEdge fill="yellow" />
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">From brief to build to live.</h2>
@@ -47,7 +47,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach puzzle-texture py-16">
+      <section className="relative band-peach py-16">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">Malaysian market coverage</h2>

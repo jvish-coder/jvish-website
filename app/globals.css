@@ -80,10 +80,6 @@ body {
 .band-coral.puzzle-texture { background-image: url("/images/puzzle-coral.svg"); }
 .band-orange.puzzle-texture { background-image: url("/images/puzzle-orange.svg"); }
 
-html[data-bg="clean"] .puzzle-texture {
-  background-image: none;
-}
-
 @media (max-width: 767px) {
   .puzzle-texture {
     background-size: 480px 320px;

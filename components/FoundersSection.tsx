@@ -83,7 +83,7 @@ export function FoundersSection() {
         </p>
         <div className="puzzle-card mt-6 px-4" style={{ ["--tab" as string]: "#ffef7d" }}>
           <div className="grid grid-cols-2 border-b border-line py-3 font-editorial text-xs font-bold uppercase tracking-[0.16em] text-ink">
-            <p>Typical agency</p>
+            <p>Typical setup</p>
             <p>Jvish</p>
           </div>
           {comparison.map((row) => (

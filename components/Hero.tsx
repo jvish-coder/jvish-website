@@ -6,19 +6,19 @@ const HERO_POSTER = "/videos/jvish-hero-poster-v3.jpg";
 
 export function Hero() {
   return (
-    <section className="relative overflow-x-clip band-paper puzzle-texture pb-16 md:pb-0">
+    <section className="relative overflow-x-clip band-paper pb-16 md:pb-0">
       <GutterPiece side="left" color="#19B8A6" rotate={-22} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
       <GutterPiece side="right" color="#BFC5FF" rotate={18} edges={{ top: "blank", right: "flat", bottom: "tab", left: "tab" }} />
       <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 pb-16 pt-8 md:grid-cols-[0.92fr_1.08fr] md:pb-16 md:pt-14">
         <div className="relative z-10">
-          <p className="font-editorial text-xs font-bold uppercase tracking-[0.22em] text-muted">
-            Kuala Lumpur · Malaysia-wide
+          <p className="font-editorial text-xs font-bold uppercase tracking-[0.16em] text-muted md:tracking-[0.18em]">
+            Event management · Fabrication · On-ground activation
           </p>
           <h1 className="mt-5 max-w-xl font-display text-5xl font-extrabold leading-[0.92] tracking-[-0.05em] text-ink md:text-7xl">
             We piece it together. <span className="marker">In person.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-7 text-muted md:text-lg">
-            Jvish is an event management and brand activation agency in Kuala Lumpur that builds booths and stages in its own workshop. Joey Ong and Jinny Liu piece strategy, logistics, and creativity together and run your event on the ground, anywhere in Malaysia.
+            Jvish is an event management and fabrication company in Kuala Lumpur. We coordinate your event end to end, build your booths and stages in our own workshop, and activate your brand on the ground, anywhere in Malaysia. Joey Ong and Jinny Liu lead every project themselves.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/#enquiry" className="btn btn-flame">

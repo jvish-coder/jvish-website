@@ -5,6 +5,7 @@ import { FoundersSection } from "@/components/FoundersSection";
 import { Hero } from "@/components/Hero";
 import { HighlightReel } from "@/components/HighlightReel";
 import { JsonLd } from "@/components/JsonLd";
+import { OfferStrip } from "@/components/OfferStrip";
 import { ProcessPuzzle } from "@/components/ProcessPuzzle";
 import { SectionEdge } from "@/components/SectionEdge";
 import { Reveal } from "@/components/Reveal";
@@ -19,7 +20,7 @@ export const metadata = {
   ...pageMetadata({
     title: "Jvish Sdn Bhd — Event Management & Brand Activation Malaysia",
     description:
-      "Founder-led event management and brand activation in Malaysia. Joey Ong and Jinny Liu plan, fabricate, and run events on the ground from Kuala Lumpur.",
+      "Jvish is a Kuala Lumpur event management and fabrication company: event coordination, in-house booth and stage fabrication, and on-ground brand activation across Malaysia.",
     path: "/",
   }),
   title: {
@@ -40,11 +41,12 @@ export default async function HomePage() {
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
       <JsonLd data={highlightReelJsonLd()} />
       <Hero />
+      <OfferStrip />
       <TrustStrip />
       <Reveal>
         <FoundersSection />
       </Reveal>
-      <section className="relative band-peach puzzle-texture py-20">
+      <section className="relative band-peach py-20">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <Reveal>
@@ -64,7 +66,7 @@ export default async function HomePage() {
       <Reveal>
         <WorkshopStrip />
       </Reveal>
-      <section className="relative band-peri puzzle-texture py-20">
+      <section className="relative band-peri py-20">
         <SectionEdge fill="peri" />
         <div className="mx-auto max-w-6xl px-5">
           <Reveal>
@@ -83,7 +85,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach puzzle-texture py-10 pb-20">
+      <section className="relative band-peach py-10 pb-20">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>
@@ -95,7 +97,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="relative band-yellow puzzle-texture py-20">
+      <section className="relative band-yellow py-20">
         <SectionEdge fill="yellow" />
         <div className="mx-auto max-w-6xl px-5">
           <p className="text-center">

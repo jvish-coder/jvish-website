@@ -218,7 +218,7 @@ async function main() {
   const type = await renderSvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}">
     <text x="600" y="162" text-anchor="middle" font-family="Montserrat ExtraBold, Montserrat" font-size="54" font-weight="800" fill="${INK}">We piece it</text>
     <text x="600" y="222" text-anchor="middle" font-family="Montserrat ExtraBold, Montserrat" font-size="54" font-weight="800" fill="${INK}">together. In person.</text>
-    <text x="600" y="264" text-anchor="middle" font-family="Montserrat SemiBold, Montserrat" font-size="22" font-weight="600" fill="${MUTED}">Event management &amp; brand activation · Malaysia</text>
+    <text x="600" y="264" text-anchor="middle" font-family="Montserrat SemiBold, Montserrat" font-size="20" font-weight="600" fill="${MUTED}">Event management · Fabrication · On-ground activation</text>
   </svg>`);
   layers.push({ input: type, left: 0, top: 0 });
 
