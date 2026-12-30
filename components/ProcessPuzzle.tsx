@@ -9,9 +9,9 @@ const colors = [
   PUZZLE_COLORS.coral,
   PUZZLE_COLORS.flame,
   PUZZLE_COLORS.orange,
-  PUZZLE_COLORS.peri,
-  PUZZLE_COLORS.yellow,
+  "#FFFFFF",
   PUZZLE_COLORS.coral,
+  PUZZLE_COLORS.flame,
   PUZZLE_COLORS.orange,
 ];
 
