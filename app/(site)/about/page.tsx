@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Jvish is a Kuala Lumpur on-ground activation company: ideation, event management and in-house booth and stage fabrication, working directly with project owners and organisers across Malaysia.",
+    "Joey Ong and Jinny Liu lead every on-ground activation project. Booths and stages come from the in-house workshop. Based in Kuala Lumpur, serving Malaysia-wide.",
   path: "/about",
 });
 

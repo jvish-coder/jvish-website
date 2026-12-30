@@ -34,7 +34,7 @@ Seven steps: Discovery, Concept, Proposal, Build, Execution, Wrap-Up, Debrief. B
 
 - [Home](https://jvish.my/): what Jvish does, recent work, highlight reel, process, services, FAQ, and enquiry form
 - [Work](https://jvish.my/work/): twelve projects
-- [Services](https://jvish.my/services/): the four services and the workshop
+- [Services](https://jvish.my/services/): the five services, including Ideation & concept development, and the workshop
 - [About](https://jvish.my/about/): founders, process, and coverage
 - [Contact](https://jvish.my/contact/): enquiry form, WhatsApp, email, and Instagram
 - [Full site guide](https://jvish.my/llms-full.txt): services, projects, process, FAQ, and contact details
