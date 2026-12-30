@@ -15,13 +15,13 @@ export function TrustStrip() {
       <div className="logo-marquee mt-8">
         <div className="logo-track px-8">
           {loop.map((brand, index) => (
-            <div key={`${brand.name}-${index}`} className="flex h-16 w-40 shrink-0 items-center justify-center">
+            <div key={`${brand.name}-${index}`} className="logo-tile">
               <SiteImage
                 src={brand.logoSrc ?? ""}
                 alt={brand.name}
                 width={160}
-                height={64}
-                className="max-h-12 w-auto max-w-[9.5rem] object-contain"
+                height={72}
+                className="logo-tile-image"
                 preload
               />
             </div>

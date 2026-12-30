@@ -18,18 +18,17 @@ export const seedSettings: SiteSettings = {
 };
 
 export const seedBrands: BrandMark[] = [
-  { name: "FitArch", logoSrc: "/images/logo-fitarch.svg" },
-  { name: "Ginvera World Spa" },
-  { name: "Guardian", logoSrc: "/images/logo-guardian.png" },
-  { name: "EBENE", logoSrc: "/images/logo-ebene.png" },
-  { name: "Goldbell", logoSrc: "/images/logo-goldbell.png" },
-  { name: "Syahirah", logoSrc: "/images/logo-syahirah.png" },
-  { name: "BIMAGE", logoSrc: "/images/logo-bimage.png" },
-  { name: "Comvita", logoSrc: "/images/logo-comvita.png" },
-  { name: "Power of Life", logoSrc: "/images/logo-poweroflife.jpg" },
-  { name: "Ventamin", logoSrc: "/images/logo-ventamin.png" },
-  { name: "Ai FM", logoSrc: "/images/logo-aifm.png" },
-  { name: "Arcserve", logoSrc: "/images/logo-arcserve.svg" },
+  { name: "FitArch", logoSrc: "/images/logo-fitarch.webp" },
+  { name: "Ginvera World Spa", logoSrc: "/images/logo-ginvera.webp" },
+  { name: "Arcserve", logoSrc: "/images/logo-arcserve.webp" },
+  { name: "Comvita", logoSrc: "/images/logo-comvita.webp" },
+  { name: "Ai FM", logoSrc: "/images/logo-aifm.webp" },
+  { name: "Ventamin", logoSrc: "/images/logo-ventamin.webp" },
+  { name: "Syahirah", logoSrc: "/images/logo-syahirah.webp" },
+  { name: "BIMAGE", logoSrc: "/images/logo-bimage.webp" },
+  { name: "EBENE", logoSrc: "/images/logo-ebene.webp" },
+  { name: "Goldbell", logoSrc: "/images/logo-goldbell.webp" },
+  { name: "Power of Life", logoSrc: "/images/logo-poweroflife.webp" },
 ];
 
 export const seedEvents: EventItem[] = [

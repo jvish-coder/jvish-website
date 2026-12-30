@@ -68,13 +68,15 @@ body {
 
 .puzzle-texture {
   background-image: url("/images/puzzle-surface.svg");
-  background-size: 720px 480px;
+  background-size: 1440px 960px;
   background-repeat: repeat;
+  background-attachment: fixed;
+  background-position: 0 0;
 }
 
 @media (max-width: 767px) {
   .puzzle-texture {
-    background-size: 480px 320px;
+    background-size: 980px 654px;
   }
 }
 
@@ -214,6 +216,27 @@ body {
 
 .group:hover .photo-zoom {
   transform: scale(1.04);
+}
+
+.logo-tile {
+  display: flex;
+  width: 196px;
+  height: 112px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(20, 20, 20, 0.06);
+}
+
+.logo-tile-image {
+  width: auto;
+  height: auto;
+  max-width: 168px;
+  max-height: 84px;
+  object-fit: contain;
 }
 
 .logo-marquee {
