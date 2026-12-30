@@ -18,8 +18,8 @@ export function Hero() {
             <span aria-hidden="true"> · </span>
             <span className="whitespace-nowrap">Event fabricator</span>
           </p>
-          <h1 className="mt-5 max-w-xl font-display text-5xl font-extrabold leading-[0.92] tracking-[-0.05em] text-ink md:text-7xl">
-            We piece it together. <span className="marker">In person.</span>
+          <h1 className="type-hero mt-5 max-w-xl text-ink">
+            We piece it together. <span className="marker whitespace-nowrap">In person.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-7 text-muted md:text-lg">
             Jvish is an on-ground activation company in Kuala Lumpur. We work directly with project owners and organisers, from the first idea to the last guest: we shape the concept, manage every detail, build your booths and stages in our own workshop, and run your activation on the ground, anywhere in Malaysia. Joey Ong and Jinny Liu lead every project themselves.

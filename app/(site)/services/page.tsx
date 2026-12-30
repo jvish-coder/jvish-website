@@ -28,8 +28,8 @@ export default async function ServicesPage() {
         <GutterPiece side="left" color="#BFC5FF" rotate={-12} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
         <div className="mx-auto max-w-6xl px-5 py-16">
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>Services</p>
-          <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold tracking-[-0.05em] md:text-6xl">
-            Workshop-built. Founder-run. <span className="marker">Pieced together</span> on site.
+          <h1 className="type-page mt-4 max-w-3xl">
+            Workshop-built. Founder-run. <span className="marker whitespace-nowrap">Pieced together</span> on site.
           </h1>
           <p className="mt-4 max-w-2xl text-ink">
             Jvish is based in Kuala Lumpur and executes Malaysia-wide, including Klang Valley floors such as 1 Utama, public sites such as Dataran DBKL, and Stadium Merdeka.

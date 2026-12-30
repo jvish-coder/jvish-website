@@ -18,7 +18,7 @@ export function HighlightReel() {
         <p className="sticker" style={{ transform: "rotate(-2deg)" }}>
           Highlight reel
         </p>
-        <h2 className="mt-4 font-display text-4xl font-extrabold tracking-[-0.04em] md:text-5xl">
+        <h2 className="type-section mt-4">
           See us <span className="marker">in action</span>
         </h2>
         <div className="relative mt-10">

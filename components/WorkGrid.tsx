@@ -64,7 +64,7 @@ export function WorkGrid({
             <p className={`sticker mt-4 ${stickerTones[index % stickerTones.length]}`} style={{ transform: `rotate(${index % 2 === 0 ? -2 : 2}deg)` }}>
               {event.client}
             </p>
-            <h3 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.03em] text-ink">{event.title}</h3>
+            <h3 className="type-card mt-3 text-ink">{event.title}</h3>
             {event.dateLabel || event.venue ? (
               <p className="mt-2 text-sm text-ink">
                 {[event.dateLabel, event.venue].filter(Boolean).join(" · ")}

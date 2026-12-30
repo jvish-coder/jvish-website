@@ -51,7 +51,7 @@ export default async function HomePage() {
             <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
               Selected work
             </p>
-            <h2 className="mt-4 max-w-2xl font-display text-4xl font-extrabold tracking-[-0.04em] md:text-5xl">
+            <h2 className="type-section mt-4 max-w-2xl">
               <span className="marker">2026 events</span>, then earlier work.
             </h2>
           </Reveal>
@@ -71,7 +71,7 @@ export default async function HomePage() {
             <p className="sticker" style={{ transform: "rotate(2deg)" }}>
               Process
             </p>
-            <h2 className="mt-4 max-w-2xl font-display text-4xl font-extrabold tracking-[-0.04em]">
+            <h2 className="type-section mt-4 max-w-2xl">
               Seven pieces. <span className="marker">One team</span> on the ground.
             </h2>
             <p className="mt-4 max-w-2xl text-ink">
@@ -89,7 +89,7 @@ export default async function HomePage() {
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>
             Services
           </p>
-          <h2 className="mt-4 font-display text-4xl font-extrabold tracking-[-0.04em]">What the founders <span className="marker">run.</span></h2>
+          <h2 className="type-section mt-4">What the founders <span className="marker">run.</span></h2>
           <div className="mt-10">
             <ServicesCarousel services={services} />
           </div>
@@ -103,7 +103,7 @@ export default async function HomePage() {
               Buyer FAQ
             </span>
           </p>
-          <h2 className="mt-4 text-center font-display text-4xl font-extrabold tracking-[-0.04em]">
+          <h2 className="type-section mt-4 text-center">
             Questions event buyers <span className="marker">ask.</span>
           </h2>
           <div className="mt-10">

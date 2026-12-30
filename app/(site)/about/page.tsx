@@ -26,7 +26,7 @@ export default function AboutPage() {
         <GutterPiece side="right" color="#19B8A6" rotate={14} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto max-w-6xl px-5 pb-6 pt-16">
           <p className="sticker" style={{ transform: "rotate(-2deg)" }}>About Jvish</p>
-          <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold leading-[0.95] tracking-[-0.05em] md:text-6xl">
+          <h1 className="type-page mt-4 max-w-3xl">
             Joey and Jinny piece every event together, <span className="marker">in person.</span>
           </h1>
           <p className="mt-5 max-w-2xl leading-7 text-ink">
@@ -38,7 +38,7 @@ export default function AboutPage() {
       <section className="relative band-yellow py-16">
         <SectionEdge fill="yellow" />
         <div className="mx-auto max-w-6xl px-5">
-          <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">From brief to build to live.</h2>
+          <h2 className="type-section">From brief to build to live.</h2>
           <p className="mt-3 max-w-2xl text-ink">
             Discovery, Concept, Proposal, Build, Execution, Wrap-Up, and Debrief. Both founders stay accountable. After the event, a post-event summary and outcomes within 5 working days.
           </p>
@@ -50,7 +50,7 @@ export default function AboutPage() {
       <section className="relative band-cream py-16">
         <SectionEdge fill="cream" />
         <div className="mx-auto max-w-6xl px-5">
-          <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">Malaysian market coverage</h2>
+          <h2 className="type-section">Malaysian market coverage</h2>
           <p className="mt-3 max-w-2xl text-ink">
             KL-based, Malaysia-wide. Delivery sites include Klang Valley malls, Dataran DBKL, Stadium Merdeka, and Merdeka 118.
           </p>

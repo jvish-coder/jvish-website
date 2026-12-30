@@ -48,7 +48,7 @@ export function FoundersSection() {
               anything
             </SpeechBubble>
           </div>
-          <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.04em] md:text-5xl">
+          <h2 className="type-section mt-4">
             The founders placing every piece are <span className="marker">on the floor.</span>
           </h2>
           <p className="mt-5 text-base leading-7 text-ink">

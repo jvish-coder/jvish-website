@@ -27,7 +27,7 @@ export default async function WorkPage() {
         <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
           Work archive
         </p>
-        <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold tracking-[-0.05em] md:text-6xl">
+        <h1 className="type-page mt-4 max-w-3xl">
           Events the founders ran <span className="marker">on the ground.</span>
         </h1>
         <p className="mt-4 max-w-2xl text-ink">

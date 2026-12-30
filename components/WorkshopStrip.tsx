@@ -40,7 +40,7 @@ export function WorkshopStrip() {
         <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
           Built in our own workshop
         </p>
-        <h2 className="mt-4 max-w-2xl font-display text-4xl font-extrabold tracking-[-0.04em] md:text-5xl">
+        <h2 className="type-section mt-4 max-w-2xl">
           The team fabricates, prints, wires, and loads — then runs it <span className="marker">on site.</span>
         </h2>
         <p className="mt-4 max-w-2xl text-ink">

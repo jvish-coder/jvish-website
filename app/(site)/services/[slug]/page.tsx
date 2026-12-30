@@ -57,7 +57,7 @@ export default async function ServicePage({
           <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
             <Link href="/services">Services</Link> · Kuala Lumpur · Malaysia-wide
           </p>
-          <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold tracking-[-0.05em] md:text-6xl">
+          <h1 className="type-page mt-4 max-w-3xl">
             {service.title}
           </h1>
           <p className="mt-5 max-w-2xl text-base font-semibold leading-7 text-ink">{service.tagline}</p>
@@ -67,7 +67,7 @@ export default async function ServicePage({
       <div className="band-paper">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr]">
         <section>
-          <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">What is included</h2>
+          <h2 className="type-sub">What is included</h2>
           <ul className="mt-5 space-y-2">
             {service.deliverables.map((item) => (
               <li key={item} className="border-b border-line py-2 text-sm text-ink">
@@ -77,7 +77,7 @@ export default async function ServicePage({
           </ul>
         </section>
         <section>
-          <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">How it runs</h2>
+          <h2 className="type-sub">How it runs</h2>
           <p className="mt-3 leading-7 text-ink">
             Jvish fabricates booths, stages, signage, and branded structures in its own workshop, then runs the event on-site from setup through wrap-up. Both founders stay accountable at every step.
           </p>
@@ -98,7 +98,7 @@ export default async function ServicePage({
       {related.length ? (
         <section className="band-yellow py-16">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Related projects</h2>
+            <h2 className="type-sub">Related projects</h2>
             <div className="mt-8 grid gap-8 md:grid-cols-3">
               {related.map((event) => (
                 <Link key={event.slug} href={`/work/${event.slug}`} className="group">
@@ -106,7 +106,7 @@ export default async function ServicePage({
                     <SiteImage src={event.heroImage.src} alt={event.heroImage.alt} fill className="photo-zoom object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
                   </div>
                   <p className="sticker mt-3" style={{ transform: "rotate(-2deg)" }}>{event.client}</p>
-                  <h3 className="mt-2 font-display text-2xl font-extrabold tracking-[-0.03em]">{event.title}</h3>
+                  <h3 className="type-card mt-2">{event.title}</h3>
                   <p className="mt-2 text-sm leading-6 text-ink">{event.summary}</p>
                 </Link>
               ))}
@@ -116,7 +116,7 @@ export default async function ServicePage({
       ) : null}
       <section className="band-coral py-16">
         <div className="mx-auto max-w-6xl px-5">
-          <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">How to enquire</h2>
+          <h2 className="type-sub">How to enquire</h2>
           <p className="mt-3 max-w-2xl leading-7 text-ink">
             Use the enquiry form on this site, email {COMPANY.email}, or WhatsApp us. Share the format, scale, venue, and timing. Jvish replies within 24 hours.
           </p>

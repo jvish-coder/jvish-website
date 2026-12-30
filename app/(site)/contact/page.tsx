@@ -34,7 +34,7 @@ export default function ContactPage() {
             <p className="sticker sticker-coral mt-5" style={{ transform: "rotate(-2deg)" }}>
               Contact
             </p>
-            <h1 className="mt-4 font-display text-5xl font-extrabold tracking-[-0.05em]">
+            <h1 className="type-page mt-4">
               Talk to Joey and Jinny directly.
             </h1>
             <p className="mt-4 leading-7 text-ink">

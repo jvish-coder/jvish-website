@@ -30,7 +30,7 @@ export function ClosingCta() {
           <p className="sticker mt-5" style={{ transform: "rotate(-2deg)" }}>
             Talk to Joey and Jinny directly
           </p>
-          <h2 className="mt-4 max-w-xl font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.04em] md:text-5xl">
+          <h2 className="type-section mt-4 max-w-xl">
             Your event is the <span className="marker">missing piece.</span>
           </h2>
           <p className="mt-4 max-w-lg text-ink">

@@ -53,6 +53,60 @@ body {
   font-family: var(--font-montserrat), Montserrat, sans-serif;
 }
 
+:root {
+  --type-hero: clamp(2.5625rem, 2.0125rem + 2vw, 3.8125rem);
+  --type-page: clamp(2.125rem, 1.55rem + 1.5vw, 2.75rem);
+  --type-section: clamp(1.8125rem, 1.45rem + 1.15vw, 2.375rem);
+  --type-sub: clamp(1.25rem, 1.1rem + 0.4vw, 1.5rem);
+  --type-card: clamp(1.125rem, 1.02rem + 0.35vw, 1.375rem);
+}
+
+.type-hero,
+.type-page,
+.type-section,
+.type-sub,
+.type-card {
+  font-family: var(--font-montserrat), Montserrat, sans-serif;
+  font-weight: 800;
+}
+
+.type-page,
+.type-section,
+.type-sub,
+.type-card {
+  text-wrap: balance;
+}
+
+.type-hero {
+  font-size: var(--type-hero);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.type-page {
+  font-size: var(--type-page);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.type-section {
+  font-size: var(--type-section);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.type-sub {
+  font-size: var(--type-sub);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.type-card {
+  font-size: var(--type-card);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
 .marker {
   background-image: linear-gradient(transparent 62%, var(--yellow) 62%);
   background-repeat: no-repeat;

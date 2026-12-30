@@ -25,10 +25,8 @@ export function ServiceCard({
           {String(index + 1).padStart(2, "0")}
         </p>
         <h3
-          className={`font-display font-extrabold tracking-[-0.04em] text-ink ${
-            compact
-              ? "mt-1.5 text-[1.625rem] leading-[1.02] md:text-[1.7rem]"
-              : "mt-3 max-w-[18rem] text-3xl leading-[0.95] md:text-4xl"
+          className={`type-card text-ink ${
+            compact ? "mt-1.5" : "mt-3 max-w-[18rem]"
           }`}
         >
           <Link href={`/services/${service.slug}`}>{service.title}</Link>
