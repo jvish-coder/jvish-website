@@ -1,6 +1,6 @@
 import { EnquirySection } from "@/components/EnquirySection";
+import { GutterPiece } from "@/components/GutterPiece";
 import { JsonLd } from "@/components/JsonLd";
-import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { SiteImage } from "@/components/SiteImage";
 import { SpeechBubble } from "@/components/SpeechBubble";
 import { COMPANY } from "@/lib/site";
@@ -22,10 +22,8 @@ export default function ContactPage() {
           { name: "Contact", path: "/contact" },
         ])}
       />
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute -right-16 top-8 hidden w-40 md:block">
-          <PuzzlePiece color="#BFC5FF" rotate={18} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
-        </div>
+      <section className="relative overflow-x-clip band-yellow puzzle-texture">
+        <GutterPiece side="right" color="#BFC5FF" rotate={18} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <SpeechBubble>
@@ -33,13 +31,13 @@ export default function ContactPage() {
               <br />
               anything
             </SpeechBubble>
-            <p className="mt-5 font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink/55">
+            <p className="sticker sticker-coral mt-5" style={{ transform: "rotate(-2deg)" }}>
               Contact
             </p>
             <h1 className="mt-4 font-display text-5xl font-extrabold tracking-[-0.05em]">
               Talk to Joey and Jinny directly.
             </h1>
-            <p className="mt-4 leading-7 text-muted">
+            <p className="mt-4 leading-7 text-ink">
               The founders you write to are the founders on site. Send the enquiry form, or reach them on WhatsApp, email, or Instagram.
             </p>
             <div className="mt-8 space-y-3 text-sm leading-6">
@@ -61,7 +59,7 @@ export default function ContactPage() {
               <p>{COMPANY.addressLine}</p>
             </div>
           </div>
-          <div className="relative aspect-[3/2] overflow-hidden lg:mt-16">
+          <div className="relative aspect-[3/2] overflow-hidden border-2 border-ink lg:mt-16">
             <SiteImage
               src="/images/founders.jpeg"
               alt="Joey Ong and Jinny Liu, co-founders of Jvish"

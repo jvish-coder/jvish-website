@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { PuzzlePiece } from "@/components/PuzzlePiece";
+import { SectionEdge } from "@/components/SectionEdge";
 
 const POSTER = "/videos/jvish-highlight-reel-poster-v3.jpg";
 const CAPTION =
@@ -12,25 +12,17 @@ export function HighlightReel() {
   const [playing, setPlaying] = useState(false);
 
   return (
-    <section className="relative overflow-hidden bg-paper py-20">
-      <div className="pointer-events-none absolute -left-10 top-8 hidden w-28 md:block">
-        <PuzzlePiece color="#FF8C42" rotate={-14} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
-      </div>
+    <section className="relative band-orange py-20">
+      <SectionEdge fill="orange" />
       <div className="mx-auto max-w-6xl px-5">
-        <p className="font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink/55">
+        <p className="sticker" style={{ transform: "rotate(-2deg)" }}>
           Highlight reel
         </p>
         <h2 className="mt-4 font-display text-4xl font-extrabold tracking-[-0.04em] md:text-5xl">
-          See us in action
+          See us <span className="marker">in action</span>
         </h2>
         <div className="relative mt-10">
-          <div className="pointer-events-none absolute -left-4 -top-6 z-10 hidden w-16 md:block">
-            <PuzzlePiece color="#F79A86" rotate={-18} edges={{ top: "flat", right: "tab", bottom: "blank", left: "tab" }} />
-          </div>
-          <div className="pointer-events-none absolute -bottom-6 -right-3 z-10 hidden w-16 md:block">
-            <PuzzlePiece color="#BFC5FF" rotate={16} edges={{ top: "tab", right: "flat", bottom: "tab", left: "blank" }} />
-          </div>
-          <div className="relative aspect-video overflow-hidden bg-ink">
+          <div className="relative aspect-video overflow-hidden border-2 border-ink bg-ink">
             <video
               ref={videoRef}
               className="h-full w-full object-cover"
@@ -60,7 +52,7 @@ export function HighlightReel() {
             )}
           </div>
         </div>
-        <p className="mt-5 max-w-2xl text-sm leading-6 text-muted">{CAPTION}</p>
+        <p className="mt-5 max-w-2xl text-sm leading-6 text-ink">{CAPTION}</p>
       </div>
     </section>
   );

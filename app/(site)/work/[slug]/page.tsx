@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { SiteImage } from "@/components/SiteImage";
 import { getEventBySlug, getEvents, getServices, relatedEvents } from "@/lib/content";
 import { servicesForEvent } from "@/lib/service-pages";
@@ -60,12 +59,10 @@ export default async function CaseStudyPage({
           className="object-cover"
           sizes="100vw"
         />
-        <div className="pointer-events-none absolute -bottom-10 right-4 w-28 md:right-16 md:w-40">
-          <PuzzlePiece color="#F79A86" rotate={16} edges={{ top: "tab", right: "blank", bottom: "tab", left: "blank" }} />
-        </div>
       </div>
+      <div className="band-peach">
       <div className="mx-auto max-w-6xl px-5 py-12">
-        <p className="font-editorial text-xs font-bold uppercase tracking-[0.18em] text-ink/50">
+        <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
           {event.client}
         </p>
         <h1 className="mt-3 font-display text-5xl font-extrabold tracking-[-0.05em] md:text-6xl">{event.title}</h1>
@@ -77,20 +74,21 @@ export default async function CaseStudyPage({
             ["Category", event.categoryLabel],
           ].filter(([, value]) => value).map(([label, value]) => (
             <div key={label}>
-              <dt className="font-editorial text-xs uppercase tracking-[0.16em] text-muted">{label}</dt>
+              <dt className="font-editorial text-xs uppercase tracking-[0.16em] text-ink">{label}</dt>
               <dd className="mt-2 text-sm">{value}</dd>
             </div>
           ))}
         </dl>
       </div>
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 pb-16 lg:grid-cols-[1.2fr_0.8fr]">
+      </div>
+      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.2fr_0.8fr]">
         <div>
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Scope</h2>
-          <p className="mt-3 leading-7 text-muted">{event.summary}</p>
+          <p className="mt-3 leading-7 text-ink">{event.summary}</p>
           <h2 className="mt-10 font-display text-3xl font-extrabold tracking-[-0.03em]">Challenge</h2>
-          <p className="mt-3 leading-7 text-muted">{event.challenge}</p>
+          <p className="mt-3 leading-7 text-ink">{event.challenge}</p>
           <h2 className="mt-10 font-display text-3xl font-extrabold tracking-[-0.03em]">Execution</h2>
-          <p className="mt-3 leading-7 text-muted">{event.execution}</p>
+          <p className="mt-3 leading-7 text-ink">{event.execution}</p>
           {event.gallery.length > 1 ? (
             <div className="mt-10 grid gap-4 md:grid-cols-2">
               {event.gallery.map((image) => (
@@ -105,12 +103,12 @@ export default async function CaseStudyPage({
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Deliverables</h2>
           <ul className="mt-5 space-y-2">
             {event.deliverables.map((item) => (
-              <li key={item} className="border-b border-line py-2 text-sm text-muted">
+              <li key={item} className="border-b border-line py-2 text-sm text-ink">
                 {item}
               </li>
             ))}
           </ul>
-          <p className="mt-8 font-editorial text-xs uppercase tracking-[0.16em] text-muted">Service</p>
+          <p className="mt-8 font-editorial text-xs uppercase tracking-[0.16em] text-ink">Service</p>
           <ul className="mt-2 space-y-1">
             {services.map((service) => (
               <li key={service.slug}>
@@ -125,13 +123,13 @@ export default async function CaseStudyPage({
           </ul>
           <Link
             href="/contact/#enquiry"
-            className="mt-8 inline-flex bg-ink px-4 py-2 font-editorial text-sm font-bold text-white"
+            className="btn btn-flame mt-8"
           >
             Plan a Similar Activation
           </Link>
         </aside>
       </div>
-      <section className="border-t border-line py-16">
+      <section className="band-yellow py-16">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Related events</h2>
           <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -140,7 +138,7 @@ export default async function CaseStudyPage({
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <SiteImage src={item.heroImage.src} alt={item.heroImage.alt} fill className="photo-zoom object-cover" sizes="33vw" />
                 </div>
-                <p className="mt-3 font-editorial text-xs font-bold uppercase tracking-wide text-ink/50">{item.client}</p>
+                <p className="sticker mt-3" style={{ transform: "rotate(-2deg)" }}>{item.client}</p>
                 <p className="mt-1 font-display text-2xl font-extrabold tracking-[-0.03em]">{item.title}</p>
               </Link>
             ))}

@@ -37,16 +37,13 @@ export function Header() {
               {link.label}
             </Link>
           ))}
-          <Link
-            href="/contact/#enquiry"
-            className="bg-ink px-4 py-2 font-editorial text-sm font-bold text-white"
-          >
+          <Link href="/contact/#enquiry" className="btn btn-flame">
             Brief the founders
           </Link>
         </nav>
         <button
           type="button"
-          className="border border-line px-3 py-2 font-editorial text-sm font-semibold text-ink md:hidden"
+          className="btn btn-white px-3 py-2 md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((value) => !value)}
@@ -69,7 +66,7 @@ export function Header() {
             ))}
             <Link
               href="/contact/#enquiry"
-              className="bg-ink px-4 py-2 text-center font-editorial text-sm font-bold text-white"
+              className="btn btn-flame"
               onClick={() => setOpen(false)}
             >
               Brief the founders

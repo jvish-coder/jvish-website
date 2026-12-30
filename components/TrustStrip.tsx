@@ -1,3 +1,4 @@
+import { SectionEdge } from "@/components/SectionEdge";
 import { SiteImage } from "@/components/SiteImage";
 import { seedBrands } from "@/lib/seed-data";
 
@@ -5,8 +6,9 @@ export function TrustStrip() {
   const loop = [...seedBrands, ...seedBrands];
 
   return (
-    <section className="border-y border-line bg-paper py-10">
-      <p className="px-5 text-center font-editorial text-xs uppercase tracking-[0.22em] text-muted">
+    <section className="relative band-yellow py-12">
+      <SectionEdge fill="yellow" />
+      <p className="px-5 text-center font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink">
         Brands Jvish has delivered for
       </p>
       <div className="logo-marquee mt-8">
@@ -23,7 +25,7 @@ export function TrustStrip() {
                   preload
                 />
               ) : (
-                <span className="text-center font-editorial text-sm font-medium tracking-wide text-ink/55">
+                <span className="text-center font-editorial text-sm font-medium tracking-wide text-ink">
                   {brand.name}
                 </span>
               )}

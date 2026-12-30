@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { PuzzlePiece } from "@/components/PuzzlePiece";
+import { GutterPiece } from "@/components/GutterPiece";
 import { SiteImage } from "@/components/SiteImage";
 import { getEvents, getServices } from "@/lib/content";
 import { sevenSteps } from "@/lib/seed-data";
@@ -51,27 +51,25 @@ export default async function ServicePage({
           { name: service.title, path: `/services/${service.slug}` },
         ])}
       />
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute -right-12 top-10 hidden w-36 md:block">
-          <PuzzlePiece color="#F79A86" rotate={16} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
-        </div>
+      <section className="relative overflow-x-clip band-peach puzzle-texture">
+        <GutterPiece side="right" color="#F79A86" rotate={16} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto max-w-6xl px-5 py-16">
-          <p className="font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink/55">
+          <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
             <Link href="/services">Services</Link> · Kuala Lumpur · Malaysia-wide
           </p>
           <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold tracking-[-0.05em] md:text-6xl">
             {service.title}
           </h1>
           <p className="mt-5 max-w-2xl text-base font-semibold leading-7 text-ink">{service.tagline}</p>
-          <p className="mt-3 max-w-2xl leading-7 text-muted">{service.description}</p>
+          <p className="mt-3 max-w-2xl leading-7 text-ink">{service.description}</p>
         </div>
       </section>
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 pb-16 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="band-paper mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr]">
         <section>
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">What is included</h2>
           <ul className="mt-5 space-y-2">
             {service.deliverables.map((item) => (
-              <li key={item} className="border-b border-line py-2 text-sm text-muted">
+              <li key={item} className="border-b border-line py-2 text-sm text-ink">
                 {item}
               </li>
             ))}
@@ -79,14 +77,14 @@ export default async function ServicePage({
         </section>
         <section>
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">How it runs</h2>
-          <p className="mt-3 leading-7 text-muted">
+          <p className="mt-3 leading-7 text-ink">
             Jvish fabricates booths, stages, signage, and branded structures in its own workshop, then runs the event on-site from setup through wrap-up. Both founders stay accountable at every step.
           </p>
           <ol className="mt-5">
             {sevenSteps.map((step) => (
               <li key={step.step} className="grid grid-cols-[3rem_1fr] border-b border-line py-3">
-                <span className="font-editorial text-xs font-bold tracking-[0.18em] text-ink/45">{step.step}</span>
-                <span className="text-sm leading-6 text-muted">
+                <span className="font-editorial text-xs font-bold tracking-[0.18em] text-ink">{step.step}</span>
+                <span className="text-sm leading-6 text-ink">
                   <strong className="block font-editorial text-ink">{step.title}</strong>
                   {step.detail}
                 </span>
@@ -96,7 +94,7 @@ export default async function ServicePage({
         </section>
       </div>
       {related.length ? (
-        <section className="border-t border-line py-16">
+        <section className="band-yellow py-16">
           <div className="mx-auto max-w-6xl px-5">
             <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Related projects</h2>
             <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -105,30 +103,30 @@ export default async function ServicePage({
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <SiteImage src={event.heroImage.src} alt={event.heroImage.alt} fill className="photo-zoom object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
                   </div>
-                  <p className="mt-3 font-editorial text-xs font-bold uppercase tracking-wide text-ink/50">{event.client}</p>
-                  <h3 className="mt-1 font-display text-2xl font-extrabold tracking-[-0.03em]">{event.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-muted">{event.summary}</p>
+                  <p className="sticker mt-3" style={{ transform: "rotate(-2deg)" }}>{event.client}</p>
+                  <h3 className="mt-2 font-display text-2xl font-extrabold tracking-[-0.03em]">{event.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-ink">{event.summary}</p>
                 </Link>
               ))}
             </div>
           </div>
         </section>
       ) : null}
-      <section className="border-t border-line py-16">
+      <section className="band-coral py-16">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">How to enquire</h2>
-          <p className="mt-3 max-w-2xl leading-7 text-muted">
+          <p className="mt-3 max-w-2xl leading-7 text-ink">
             Use the enquiry form on this site, email {COMPANY.email}, or WhatsApp us. Share the format, scale, venue, and timing. Jvish replies within 24 hours.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/contact/#enquiry" className="bg-ink px-5 py-3 font-editorial text-sm font-bold text-white">
+            <Link href="/contact/#enquiry" className="btn btn-yellow">
               Tell us about your event
             </Link>
             <a
               href={COMPANY.whatsappUrl}
               target="_blank"
               rel="noreferrer"
-              className="border border-ink/20 px-5 py-3 font-editorial text-sm font-bold text-ink"
+              className="btn btn-white"
             >
               WhatsApp {COMPANY.whatsappDisplay}
             </a>

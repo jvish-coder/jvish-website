@@ -3,7 +3,7 @@
 :root {
   --paper: #f7f5f0;
   --ink: #141414;
-  --muted: #5c5c5c;
+  --muted: #3a3a3a;
   --line: rgba(20, 20, 20, 0.12);
   --green: #234f1e;
   --yellow: #ffef7d;
@@ -54,10 +54,131 @@ body {
 }
 
 .marker {
-  background-image: linear-gradient(transparent 68%, var(--yellow) 68%);
+  background-image: linear-gradient(transparent 62%, var(--yellow) 62%);
   background-repeat: no-repeat;
   background-size: 100% 100%;
 }
+
+.band-paper { background-color: var(--paper); }
+.band-yellow { background-color: var(--yellow); }
+.band-peri { background-color: var(--peri); }
+.band-peach { background-color: #ffd8cc; }
+.band-coral { background-color: var(--coral); }
+.band-orange { background-color: var(--orange); }
+
+.puzzle-texture {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cpath d='M8 28h18c0-8 8-8 8 0h18v18c8 0 8 8 0 8v18H34c0-8-8-8-8 0H8V54c-8 0-8-8 0-8V28Z' fill='none' stroke='%23141414' stroke-opacity='0.07' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-size: 84px 84px;
+}
+
+.section-edge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 28px;
+  transform: translateY(-27px);
+  pointer-events: none;
+}
+
+.sticker {
+  display: inline-block;
+  padding: 0.28rem 0.6rem;
+  background: var(--yellow);
+  color: var(--ink);
+  font-family: var(--font-montserrat), Montserrat, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.sticker-coral { background: var(--coral); }
+.sticker-peri { background: var(--peri); }
+.sticker-orange { background: var(--orange); }
+.sticker-flame { background: var(--flame); color: var(--ink); }
+
+.puzzle-card {
+  position: relative;
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.puzzle-card::after {
+  content: "";
+  position: absolute;
+  top: 1.4rem;
+  right: -11px;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--tab, var(--coral));
+  border: 2px solid var(--ink);
+}
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--ink);
+  padding: 0.7rem 1.15rem;
+  font-family: var(--font-montserrat), Montserrat, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -8px;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: inherit;
+  border: 2px solid var(--ink);
+  transform: translateY(-50%);
+}
+
+.btn:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+}
+
+.btn.fixed {
+  position: fixed;
+}
+
+@media (min-width: 768px) {
+  .btn.md\:hidden {
+    display: none;
+  }
+}
+
+.btn-flame { background: var(--flame); }
+.btn-yellow { background: var(--yellow); }
+.btn-peri { background: var(--peri); }
+.btn-coral { background: var(--coral); }
+.btn-white { background: #fff; }
 
 .rule {
   height: 1px;
@@ -135,6 +256,55 @@ body {
   letter-spacing: 0.01em;
 }
 
+.assembled-puzzle {
+  position: relative;
+  width: 100%;
+}
+
+.assembled-puzzle-lcp {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.assembled-puzzle-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 10px 0 rgba(20, 20, 20, 0.12));
+}
+
+.assembled-puzzle-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.puzzle-snap {
+  transform: translate(0, 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .puzzle-snap {
+    animation: puzzle-snap 640ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+}
+
+@keyframes puzzle-snap {
+  from {
+    opacity: 0.35;
+    transform: translate(var(--sx, 0), var(--sy, 12px));
+  }
+  to {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+
 .slot-piece {
   transform: rotate(var(--to-rotate, 0deg));
   animation: slot-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
@@ -162,9 +332,18 @@ body {
     opacity: 1;
     transform: none;
   }
-  .slot-piece {
+  .slot-piece,
+  .puzzle-snap {
     animation: none !important;
     opacity: 1;
-    transform: rotate(var(--to-rotate, 0deg));
+    transform: none;
+  }
+  .btn,
+  .btn:hover,
+  .btn:active,
+  .photo-zoom,
+  .group:hover .photo-zoom {
+    transition: none !important;
+    transform: none !important;
   }
 }

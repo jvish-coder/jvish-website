@@ -240,7 +240,7 @@ export function EnquiryForm({
       </div>
       <button
         type="submit"
-        className="mt-6 bg-ink px-5 py-3 font-editorial text-sm font-bold text-white disabled:opacity-50"
+        className="btn btn-flame mt-6"
         disabled={status === "sending"}
       >
         {status === "sending" ? "Sending…" : "Send enquiry"}

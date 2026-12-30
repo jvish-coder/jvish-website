@@ -1,6 +1,6 @@
 import { ClosingCta } from "@/components/ClosingCta";
+import { GutterPiece } from "@/components/GutterPiece";
 import { JsonLd } from "@/components/JsonLd";
-import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { ServicesBento } from "@/components/ServicesBento";
 import { WorkshopStrip } from "@/components/WorkshopStrip";
 import { getServices } from "@/lib/content";
@@ -24,16 +24,14 @@ export default async function ServicesPage() {
           { name: "Services", path: "/services" },
         ])}
       />
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute -left-10 top-16 hidden w-28 md:block">
-          <PuzzlePiece color="#BFC5FF" rotate={-12} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
-        </div>
+      <section className="relative overflow-x-clip band-peach puzzle-texture">
+        <GutterPiece side="left" color="#BFC5FF" rotate={-12} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
         <div className="mx-auto max-w-6xl px-5 py-16">
-          <p className="font-editorial text-xs font-bold uppercase tracking-[0.22em] text-ink/55">Services</p>
+          <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>Services</p>
           <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold tracking-[-0.05em] md:text-6xl">
-            Workshop-built. Founder-run. Pieced together on site.
+            Workshop-built. Founder-run. <span className="marker">Pieced together</span> on site.
           </h1>
-          <p className="mt-4 max-w-2xl text-muted">
+          <p className="mt-4 max-w-2xl text-ink">
             Jvish is based in Kuala Lumpur and executes Malaysia-wide, including Klang Valley floors such as 1 Utama, public sites such as Dataran DBKL, and Stadium Merdeka.
           </p>
           <div className="mt-12">
