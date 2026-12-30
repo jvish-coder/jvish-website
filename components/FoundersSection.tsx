@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PuzzlePiece } from "@/components/PuzzlePiece";
 import { SiteImage } from "@/components/SiteImage";
 import { SpeechBubble } from "@/components/SpeechBubble";
@@ -61,11 +62,24 @@ export function FoundersSection() {
               <div key={founder.name}>
                 <p className="font-display text-2xl font-extrabold tracking-[-0.03em]">{founder.name}</p>
                 <p className="mt-1 text-sm text-muted">{founder.role}</p>
-                <a className="mt-2 inline-block text-sm font-semibold text-ink underline decoration-warm-yellow decoration-2 underline-offset-4" href={founder.phoneHref}>
-                  {founder.phone}
-                </a>
               </div>
             ))}
+          </div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              className="bg-ink px-4 py-2 font-editorial text-sm font-bold text-white"
+              href={COMPANY.whatsappUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              WhatsApp {COMPANY.whatsappDisplay}
+            </a>
+            <Link
+              className="border border-ink/20 px-4 py-2 font-editorial text-sm font-bold text-ink"
+              href="/contact/#enquiry"
+            >
+              Tell us about your event
+            </Link>
           </div>
         </div>
       </div>

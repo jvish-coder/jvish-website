@@ -23,14 +23,10 @@ export const COMPANY = {
     {
       name: "Joey Ong",
       role: "Co-Founder, Business Development",
-      phone: "+60 10-393 8943",
-      phoneHref: "tel:+60103938943",
     },
     {
       name: "Jinny Liu",
       role: "Co-Founder, Operations",
-      phone: "+60 14-989 4539",
-      phoneHref: "tel:+60149894539",
     },
   ],
 } as const;
