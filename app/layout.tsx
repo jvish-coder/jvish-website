@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
-import { COMPANY, SITE_URL } from "@/lib/site";
+import { COMPANY, OG_IMAGE_ALT, OG_IMAGE_PATH, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -30,11 +30,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_MY",
     siteName: COMPANY.legalName,
-    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
+    images: [{ url: OG_IMAGE_PATH, width: 1200, height: 630, alt: OG_IMAGE_ALT }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/images/og-image.jpg"],
+    images: [OG_IMAGE_PATH],
   },
 };
 

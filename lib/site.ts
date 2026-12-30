@@ -1,6 +1,10 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://jvish.my";
 
+export const OG_IMAGE_PATH = "/images/og-jvish-2026.jpg";
+export const OG_IMAGE_ALT =
+  "Jvish founders Joey Ong and Jinny Liu — We piece it together. In person.";
+
 export const COMPANY = {
   legalName: "Jvish Sdn Bhd",
   shortName: "Jvish",

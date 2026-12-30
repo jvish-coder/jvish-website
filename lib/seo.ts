@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { COMPANY, SITE_URL } from "@/lib/site";
+import { COMPANY, OG_IMAGE_ALT, OG_IMAGE_PATH, SITE_URL } from "@/lib/site";
 import type { EventItem, FaqItem, SiteSettings } from "@/lib/types";
 
 export function pageMetadata({
@@ -31,10 +31,10 @@ export function pageMetadata({
       type: "website",
       images: [
         {
-          url: `${SITE_URL}/images/og-image.jpg`,
+          url: `${SITE_URL}${OG_IMAGE_PATH}`,
           width: 1200,
           height: 630,
-          alt: "Jvish Sdn Bhd — event management and brand activation in Malaysia",
+          alt: OG_IMAGE_ALT,
         },
       ],
     },
@@ -42,7 +42,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}/images/og-image.jpg`],
+      images: [`${SITE_URL}${OG_IMAGE_PATH}`],
     },
   };
 }
@@ -58,7 +58,7 @@ export function organizationJsonLd(settings: SiteSettings) {
         alternateName: COMPANY.alternateName,
         url: SITE_URL,
         logo: `${SITE_URL}/images/jvish-logo.png`,
-        image: `${SITE_URL}/images/og-image.jpg`,
+        image: `${SITE_URL}${OG_IMAGE_PATH}`,
         description:
           "Event management and brand activation agency in Kuala Lumpur. Jvish plans, fabricates, and executes events in-house.",
         foundingDate: COMPANY.foundingDate,

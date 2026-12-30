@@ -37,6 +37,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# share-image font cache
+/scripts/.og-fonts/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
