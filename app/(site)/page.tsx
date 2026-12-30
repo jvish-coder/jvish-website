@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ProcessPuzzle } from "@/components/ProcessPuzzle";
 import { SectionEdge } from "@/components/SectionEdge";
 import { Reveal } from "@/components/Reveal";
-import { ServicesBento } from "@/components/ServicesBento";
+import { ServicesCarousel } from "@/components/ServicesCarousel";
 import { TrustStrip } from "@/components/TrustStrip";
 import { WorkGrid } from "@/components/WorkGrid";
 import { WorkshopStrip } from "@/components/WorkshopStrip";
@@ -91,7 +91,7 @@ export default async function HomePage() {
           </p>
           <h2 className="mt-4 font-display text-4xl font-extrabold tracking-[-0.04em]">What the founders <span className="marker">run.</span></h2>
           <div className="mt-10">
-            <ServicesBento services={services} />
+            <ServicesCarousel services={services} />
           </div>
         </div>
       </section>
