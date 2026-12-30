@@ -6,7 +6,7 @@ export function EnquirySection() {
   return (
     <section id="enquiry" className="relative scroll-mt-24 overflow-x-clip band-paper puzzle-texture py-20">
       <SectionEdge fill="paper" />
-      <GutterPiece side="right" color="#F79A86" rotate={16} edges={{ top: "flat", right: "tab", bottom: "blank", left: "tab" }} />
+      <GutterPiece side="right" color="#19B8A6" rotate={16} edges={{ top: "flat", right: "tab", bottom: "blank", left: "tab" }} />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
         <div>
           <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>

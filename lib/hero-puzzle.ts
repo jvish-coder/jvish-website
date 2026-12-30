@@ -18,7 +18,7 @@ export const HERO_PIECES: HeroPiece[] = [
   { id: "fitarch", x: 52, y: 48, w: 198, h: 130, src: "/images/fitarch-walkathon-2026.jpg", alt: "FitArch Walkathon 2026 participants at Dataran DBKL" },
   { id: "video", x: 250, y: 26, w: 214, h: 152, src: "/videos/jvish-hero-poster-v3.jpg", alt: "Jvish crew building event sets, from empty halls to finished activations", video: true },
   { id: "ginvera", x: 464, y: 42, w: 186, h: 136, src: "/images/ginvera-reset-movement-2026.jpg", alt: "Ginvera World Spa and Guardian Reset Movement activation" },
-  { id: "coral", x: 16, y: 178, w: 74, h: 172, color: "#F79A86", alt: "" },
+  { id: "coral", x: 16, y: 178, w: 74, h: 172, color: "#19B8A6", alt: "" },
   { id: "ebene", x: 90, y: 178, w: 160, h: 172, src: "/images/event-01.jpeg", alt: "EBENE Bio-Ray Healthcare CNY PR Launch at Sunway Velocity Mall" },
   { id: "founders", x: 250, y: 178, w: 276, h: 220, src: "/images/founders.jpeg", alt: "Joey Ong and Jinny Liu, co-founders of Jvish", imageAnchor: "xMidYMid slice" },
   { id: "skyrace", x: 526, y: 178, w: 148, h: 172, src: "/images/ebene-sky-race-2026.jpg", alt: "EBENE finish-line zone at The IHH Sky Race 2026" },

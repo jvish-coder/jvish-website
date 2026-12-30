@@ -7,7 +7,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
         <details
           key={faq.question}
           className="puzzle-card px-5 py-2"
-          style={{ ["--tab" as string]: ["#f79a86", "#ff8c42", "#bfc5ff", "#f2481d"][index % 4] }}
+          style={{ ["--tab" as string]: ["#19b8a6", "#ff8c42", "#bfc5ff", "#f2481d"][index % 4] }}
         >
           <summary className="cursor-pointer list-none py-4 font-display text-xl font-extrabold tracking-[-0.03em] text-ink">
             {faq.question}

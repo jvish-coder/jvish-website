@@ -28,7 +28,7 @@ const defaultEdges: PuzzleEdges = {
 
 export function PuzzlePiece({
   edges = defaultEdges,
-  color = "#F79A86",
+  color = "#19B8A6",
   imageSrc,
   imageAlt = "",
   rotate = 0,

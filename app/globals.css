@@ -7,7 +7,7 @@
   --line: rgba(20, 20, 20, 0.12);
   --green: #234f1e;
   --yellow: #ffef7d;
-  --coral: #f79a86;
+  --coral: #19b8a6;
   --flame: #f2481d;
   --orange: #ff8c42;
   --peri: #bfc5ff;
@@ -276,12 +276,34 @@ body {
   pointer-events: none;
 }
 
-.assembled-puzzle-board {
+.assembled-puzzle-stage {
+  position: relative;
+}
+
+.assembled-puzzle-board,
+.assembled-puzzle-stroke {
   display: block;
   width: 100%;
   height: auto;
   overflow: visible;
+}
+
+.assembled-puzzle-board {
   filter: drop-shadow(0 10px 0 rgba(20, 20, 20, 0.12));
+}
+
+.assembled-puzzle-stroke {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .assembled-puzzle {
+    width: 90vw;
+    max-width: 90vw;
+    margin-left: calc(50% - 45vw);
+  }
 }
 
 .hero-piece {
@@ -303,10 +325,18 @@ body {
 }
 
 .assembled-puzzle-video {
+  position: absolute;
   display: block;
-  width: 100%;
-  height: 100%;
   object-fit: cover;
+  pointer-events: none;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+  -webkit-mask-source-type: alpha;
+  mask-mode: alpha;
 }
 
 .puzzle-snap {

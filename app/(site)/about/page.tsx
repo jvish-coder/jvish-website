@@ -23,7 +23,7 @@ export default function AboutPage() {
         ])}
       />
       <section className="relative overflow-x-clip band-paper puzzle-texture">
-        <GutterPiece side="right" color="#F79A86" rotate={14} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
+        <GutterPiece side="right" color="#19B8A6" rotate={14} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto max-w-6xl px-5 pb-6 pt-16">
           <p className="sticker" style={{ transform: "rotate(-2deg)" }}>About Jvish</p>
           <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold leading-[0.95] tracking-[-0.05em] md:text-6xl">
@@ -35,7 +35,7 @@ export default function AboutPage() {
         </div>
       </section>
       <FoundersSection />
-      <section className="relative band-yellow py-16">
+      <section className="relative band-yellow puzzle-texture py-16">
         <SectionEdge fill="yellow" />
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">From brief to build to live.</h2>
@@ -47,7 +47,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach py-16">
+      <section className="relative band-peach puzzle-texture py-16">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">Malaysian market coverage</h2>

@@ -18,7 +18,7 @@ const PAD = 22;
 const VIEW = 100 + PAD * 2;
 
 const COLORS = {
-  coral: "#F79A86",
+  coral: "#19B8A6",
   flame: "#F2481D",
   orange: "#FF8C42",
   peri: "#BFC5FF",

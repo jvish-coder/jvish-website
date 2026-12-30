@@ -5,7 +5,7 @@ import { COMPANY } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="relative mt-auto band-peri text-ink">
+    <footer className="relative mt-auto band-peri puzzle-texture text-ink">
       <SectionEdge fill="peri" />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-3">
         <div>

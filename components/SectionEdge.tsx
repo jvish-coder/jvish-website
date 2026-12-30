@@ -3,7 +3,7 @@ const FILLS = {
   yellow: "#ffef7d",
   peri: "#bfc5ff",
   peach: "#ffd8cc",
-  coral: "#f79a86",
+  coral: "#19b8a6",
   orange: "#ff8c42",
 } as const;
 

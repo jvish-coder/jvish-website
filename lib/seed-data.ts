@@ -18,18 +18,18 @@ export const seedSettings: SiteSettings = {
 };
 
 export const seedBrands: BrandMark[] = [
-  { name: "FitArch" },
+  { name: "FitArch", logoSrc: "/images/logo-fitarch.svg" },
   { name: "Ginvera World Spa" },
-  { name: "Guardian" },
-  { name: "EBENE", logoSrc: "/images/logo-ebene.jpeg" },
+  { name: "Guardian", logoSrc: "/images/logo-guardian.png" },
+  { name: "EBENE", logoSrc: "/images/logo-ebene.png" },
   { name: "Goldbell", logoSrc: "/images/logo-goldbell.png" },
   { name: "Syahirah", logoSrc: "/images/logo-syahirah.png" },
   { name: "BIMAGE", logoSrc: "/images/logo-bimage.png" },
-  { name: "Comvita", logoSrc: "/images/logo-comvita.jpeg" },
+  { name: "Comvita", logoSrc: "/images/logo-comvita.png" },
   { name: "Power of Life", logoSrc: "/images/logo-poweroflife.jpg" },
-  { name: "Ventamin", logoSrc: "/images/logo-ventamin.jpeg" },
-  { name: "Ai FM", logoSrc: "/images/logo-aifm.jpeg" },
-  { name: "Arcserve", logoSrc: "/images/logo-arcserve.jpeg" },
+  { name: "Ventamin", logoSrc: "/images/logo-ventamin.png" },
+  { name: "Ai FM", logoSrc: "/images/logo-aifm.png" },
+  { name: "Arcserve", logoSrc: "/images/logo-arcserve.svg" },
 ];
 
 export const seedEvents: EventItem[] = [

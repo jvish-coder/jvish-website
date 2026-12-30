@@ -22,7 +22,7 @@ const comparison = [
 
 export function FoundersSection() {
   return (
-    <section id="founders" className="relative scroll-mt-24 overflow-x-clip band-peri py-20 md:py-28">
+    <section id="founders" className="relative scroll-mt-24 overflow-x-clip band-peri puzzle-texture py-20 md:py-28">
       <SectionEdge fill="peri" />
       <GutterPiece side="right" color="#FF8C42" rotate={18} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
       <div className="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">

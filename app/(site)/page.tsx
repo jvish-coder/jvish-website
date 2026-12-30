@@ -44,7 +44,7 @@ export default async function HomePage() {
       <Reveal>
         <FoundersSection />
       </Reveal>
-      <section className="relative band-peach py-20">
+      <section className="relative band-peach puzzle-texture py-20">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <Reveal>
@@ -64,7 +64,7 @@ export default async function HomePage() {
       <Reveal>
         <WorkshopStrip />
       </Reveal>
-      <section className="relative band-peri py-20">
+      <section className="relative band-peri puzzle-texture py-20">
         <SectionEdge fill="peri" />
         <div className="mx-auto max-w-6xl px-5">
           <Reveal>
@@ -83,7 +83,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach py-10 pb-20">
+      <section className="relative band-peach puzzle-texture py-10 pb-20">
         <SectionEdge fill="peach" />
         <div className="mx-auto max-w-6xl px-5">
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>
@@ -95,7 +95,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="relative band-yellow py-20">
+      <section className="relative band-yellow puzzle-texture py-20">
         <SectionEdge fill="yellow" />
         <div className="mx-auto max-w-6xl px-5">
           <p className="text-center">

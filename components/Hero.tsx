@@ -7,7 +7,7 @@ const HERO_POSTER = "/videos/jvish-hero-poster-v3.jpg";
 export function Hero() {
   return (
     <section className="relative overflow-x-clip band-paper puzzle-texture pb-16 md:pb-0">
-      <GutterPiece side="left" color="#F79A86" rotate={-22} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
+      <GutterPiece side="left" color="#19B8A6" rotate={-22} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
       <GutterPiece side="right" color="#BFC5FF" rotate={18} edges={{ top: "blank", right: "flat", bottom: "tab", left: "tab" }} />
       <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 pb-16 pt-8 md:grid-cols-[0.92fr_1.08fr] md:pb-16 md:pt-14">
         <div className="relative z-10">

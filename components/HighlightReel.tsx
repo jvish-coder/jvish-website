@@ -12,7 +12,7 @@ export function HighlightReel() {
   const [playing, setPlaying] = useState(false);
 
   return (
-    <section className="relative band-orange py-20">
+    <section className="relative band-orange puzzle-texture py-20">
       <SectionEdge fill="orange" />
       <div className="mx-auto max-w-6xl px-5">
         <p className="sticker" style={{ transform: "rotate(-2deg)" }}>

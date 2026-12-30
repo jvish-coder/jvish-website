@@ -52,7 +52,7 @@ export default async function ServicePage({
         ])}
       />
       <section className="relative overflow-x-clip band-peach puzzle-texture">
-        <GutterPiece side="right" color="#F79A86" rotate={16} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
+        <GutterPiece side="right" color="#19B8A6" rotate={16} edges={{ top: "tab", right: "flat", bottom: "blank", left: "tab" }} />
         <div className="mx-auto max-w-6xl px-5 py-16">
           <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
             <Link href="/services">Services</Link> · Kuala Lumpur · Malaysia-wide
@@ -64,7 +64,8 @@ export default async function ServicePage({
           <p className="mt-3 max-w-2xl leading-7 text-ink">{service.description}</p>
         </div>
       </section>
-      <div className="band-paper mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="band-paper puzzle-texture">
+      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr]">
         <section>
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">What is included</h2>
           <ul className="mt-5 space-y-2">
@@ -93,8 +94,9 @@ export default async function ServicePage({
           </ol>
         </section>
       </div>
+      </div>
       {related.length ? (
-        <section className="band-yellow py-16">
+        <section className="band-yellow puzzle-texture py-16">
           <div className="mx-auto max-w-6xl px-5">
             <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">Related projects</h2>
             <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -112,7 +114,7 @@ export default async function ServicePage({
           </div>
         </section>
       ) : null}
-      <section className="band-coral py-16">
+      <section className="band-coral puzzle-texture py-16">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-3xl font-extrabold tracking-[-0.03em]">How to enquire</h2>
           <p className="mt-3 max-w-2xl leading-7 text-ink">
