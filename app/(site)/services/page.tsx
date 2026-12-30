@@ -24,7 +24,7 @@ export default async function ServicesPage() {
           { name: "Services", path: "/services" },
         ])}
       />
-      <section className="relative overflow-x-clip band-peach">
+      <section className="relative overflow-x-clip band-peri-light">
         <GutterPiece side="left" color="#BFC5FF" rotate={-12} edges={{ top: "tab", right: "blank", bottom: "tab", left: "flat" }} />
         <div className="mx-auto max-w-6xl px-5 py-16">
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>Services</p>

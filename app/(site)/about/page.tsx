@@ -47,8 +47,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach py-16">
-        <SectionEdge fill="peach" />
+      <section className="relative band-cream py-16">
+        <SectionEdge fill="cream" />
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="font-display text-4xl font-extrabold tracking-[-0.04em]">Malaysian market coverage</h2>
           <p className="mt-3 max-w-2xl text-ink">

@@ -60,7 +60,7 @@ export default async function CaseStudyPage({
           sizes="100vw"
         />
       </div>
-      <div className="band-peach">
+      <div className="band-cream">
       <div className="mx-auto max-w-6xl px-5 py-12">
         <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
           {event.client}

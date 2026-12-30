@@ -44,8 +44,8 @@ export default async function HomePage() {
       <Reveal>
         <FoundersSection />
       </Reveal>
-      <section className="relative band-peach py-20">
-        <SectionEdge fill="peach" />
+      <section className="relative band-cream py-20">
+        <SectionEdge fill="cream" />
         <div className="mx-auto max-w-6xl px-5">
           <Reveal>
             <p className="sticker sticker-coral" style={{ transform: "rotate(-2deg)" }}>
@@ -83,8 +83,8 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="relative band-peach py-10 pb-20">
-        <SectionEdge fill="peach" />
+      <section className="relative band-peri-light py-10 pb-20">
+        <SectionEdge fill="periLight" />
         <div className="mx-auto max-w-6xl px-5">
           <p className="sticker sticker-orange" style={{ transform: "rotate(-2deg)" }}>
             Services

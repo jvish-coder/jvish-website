@@ -108,7 +108,8 @@ body {
 .band-paper { background-color: var(--paper); }
 .band-yellow { background-color: var(--yellow); }
 .band-peri { background-color: var(--peri); }
-.band-peach { background-color: #ffd8cc; }
+.band-peri-light { background-color: #e4e6ff; }
+.band-cream { background-color: #f6f3ec; }
 .band-coral { background-color: var(--coral); }
 .band-orange { background-color: var(--orange); }
 
@@ -122,7 +123,8 @@ body {
 .band-paper.puzzle-texture { background-image: url("/images/puzzle-paper.svg"); }
 .band-yellow.puzzle-texture { background-image: url("/images/puzzle-yellow.svg"); }
 .band-peri.puzzle-texture { background-image: url("/images/puzzle-peri.svg"); }
-.band-peach.puzzle-texture { background-image: url("/images/puzzle-peach.svg"); }
+.band-peri-light.puzzle-texture { background-image: url("/images/puzzle-peri.svg"); }
+.band-cream.puzzle-texture { background-image: url("/images/puzzle-paper.svg"); }
 .band-coral.puzzle-texture { background-image: url("/images/puzzle-coral.svg"); }
 .band-orange.puzzle-texture { background-image: url("/images/puzzle-orange.svg"); }
 

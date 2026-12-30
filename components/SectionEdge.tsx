@@ -2,7 +2,8 @@ const FILLS = {
   paper: "#f7f5f0",
   yellow: "#ffef7d",
   peri: "#bfc5ff",
-  peach: "#ffd8cc",
+  periLight: "#e4e6ff",
+  cream: "#f6f3ec",
   coral: "#19b8a6",
   orange: "#ff8c42",
 } as const;
