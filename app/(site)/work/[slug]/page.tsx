@@ -38,15 +38,6 @@ export default async function CaseStudyPage({
   if (!event) notFound();
   const events = await getEvents();
   const related = relatedEvents(events, event);
-  const briefType =
-    event.category === "mall-roadshows-pr-launches"
-      ? event.categoryLabel.toLowerCase().includes("pr")
-        ? "PR / Product Launch"
-        : "Mall Roadshow / Concourse Activation"
-      : event.category === "mass-sports-activations"
-        ? "Mass Walkathon / Sports Event"
-        : "Corporate Conference / Brand Experience";
-  const briefHref = `/contact?type=${encodeURIComponent(briefType)}&event=${encodeURIComponent(`${event.client} — ${event.title}`)}`;
 
   return (
     <article>
@@ -118,7 +109,7 @@ export default async function CaseStudyPage({
             ))}
           </ul>
           <Link
-            href={briefHref}
+            href="/contact/#enquiry"
             className="mt-8 inline-flex bg-ink px-4 py-2 font-editorial text-sm font-bold text-white"
           >
             Plan a Similar Activation

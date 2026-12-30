@@ -586,7 +586,7 @@ export const seedFaqs: FaqItem[] = [
   {
     question: "How do I request a quote from Jvish?",
     answer:
-      "Use the Event Brief Builder on this site, email hello@jvish.my, or WhatsApp us. We reply within 24 hours with a real response, not a template.",
+      "Use the enquiry form on this site, email hello@jvish.my, or WhatsApp us. We reply within 1 working day with a real response, not a template.",
     sortOrder: 5,
   },
 ];

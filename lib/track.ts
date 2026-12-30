@@ -14,10 +14,6 @@ export function track(event: string, params?: Record<string, string | number>) {
   gtag("event", event, params ?? {});
 }
 
-export function trackBriefStep(step: number) {
-  track("brief_step", { step });
-}
-
 export function trackLead(eventType: string, method: "whatsapp" | "email" | "enquiry") {
   track("generate_lead", {
     event_type: eventType,

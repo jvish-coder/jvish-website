@@ -42,7 +42,6 @@ export function Footer() {
           <p><Link href="/services">Services</Link></p>
           <p><Link href="/about">About</Link></p>
           <p><Link href="/contact/#enquiry">Tell us about your event</Link></p>
-          <p><Link href="/contact">Event Brief Builder</Link></p>
           <p>
             <a href={COMPANY.instagramUrl} target="_blank" rel="noreferrer">
               Instagram {COMPANY.instagramHandle}

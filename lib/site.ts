@@ -39,6 +39,3 @@ export function whatsappHref(message: string) {
   return `${COMPANY.whatsappUrl}?text=${encodeURIComponent(message)}`;
 }
 
-export function mailtoHref(subject: string, body: string) {
-  return `mailto:${COMPANY.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}

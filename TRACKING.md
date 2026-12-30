@@ -27,7 +27,6 @@ For a local check, copy `.env.example` to `.env.local`, paste the IDs there, and
 - `whatsapp_click` when someone taps a WhatsApp link or button
 - `email_click` when someone taps an email link
 - `phone_click` when someone taps a phone number
-- `brief_step` when the brief builder moves to another step, with the step number
-- `generate_lead` when an enquiry is sent, or when the brief is handed off by WhatsApp or email, with the event type and the method
+- `generate_lead` when an enquiry is sent, with the event type and the method
 
-If both the Ads ID and the lead label are set, a completed brief handoff also sends the Google Ads conversion.
+If both the Ads ID and the lead label are set, a sent enquiry also sends the Google Ads conversion.

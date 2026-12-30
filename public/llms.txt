@@ -32,9 +32,9 @@ Seven steps: Discovery, Concept, Proposal, Build, Execution, Wrap-Up, Debrief. B
 
 ## Key pages
 
-- [Home](https://jvish.my/): positioning, work, process, FAQ, and brief builder
+- [Home](https://jvish.my/): positioning, work, process, FAQ, and enquiry form
 - [Work](https://jvish.my/work): verified portfolio
 - [Services](https://jvish.my/services): capabilities and fabrication
 - [About](https://jvish.my/about): founders, process, and coverage
-- [Event Brief Builder](https://jvish.my/contact): structured enquiry
+- [Contact](https://jvish.my/contact): enquiry form, WhatsApp, email, and Instagram
 - [Full site guide](https://jvish.my/llms-full.txt): services, portfolio, process, and contact details
