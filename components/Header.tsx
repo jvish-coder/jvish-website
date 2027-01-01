@@ -8,6 +8,8 @@ const links = [
   { href: "/work", label: "Work" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
+  // No room for a fifth link in the top bar between 768px and 1023px; the footer still has it.
+  { href: "/articles", label: "Articles", className: "md:hidden lg:inline" },
   { href: "/contact/#enquiry", label: "Contact" },
 ];
 
@@ -42,7 +44,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="font-editorial text-sm font-bold text-ink transition hover:text-ink"
+              className={`font-editorial text-sm font-bold text-ink transition hover:text-ink ${link.className ?? ""}`}
             >
               {link.label}
             </Link>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { COMPANY, OG_IMAGE_ALT, OG_IMAGE_PATH, SITE_URL } from "@/lib/site";
+import type { Article } from "@/lib/articles";
 import type { EventItem, FaqItem, ServiceItem, SiteSettings } from "@/lib/types";
 
 export function pageMetadata({
@@ -196,5 +197,21 @@ export function serviceJsonLd(service: ServiceItem) {
     url: `${SITE_URL}/services/${service.slug}/`,
     provider: { "@id": `${SITE_URL}/#organization` },
     areaServed: { "@type": "Country", name: "Malaysia" },
+  };
+}
+
+export function articleJsonLd(article: Article) {
+  const url = `${SITE_URL}/articles/${article.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.description,
+    url,
+    mainEntityOfPage: url,
+    inLanguage: "en-MY",
+    image: `${SITE_URL}${OG_IMAGE_PATH}`,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
   };
 }

@@ -39,6 +39,7 @@ export function Footer() {
           <p className="mt-3"><Link href="/work">Work archive</Link></p>
           <p><Link href="/services">Services</Link></p>
           <p><Link href="/about">About</Link></p>
+          <p><Link href="/articles">Articles</Link></p>
           <p><Link href="/contact/#enquiry">Tell us about your event</Link></p>
           <p>
             <a href={COMPANY.instagramUrl} target="_blank" rel="noreferrer">

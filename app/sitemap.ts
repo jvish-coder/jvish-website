@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { articles } from "@/lib/articles";
 import { getEvents, getServices } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 
@@ -26,6 +27,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.7,
+    })),
+    { url: pageUrl("/articles"), lastModified: now, changeFrequency: "weekly", priority: 0.6 },
+    ...articles.map((article) => ({
+      url: pageUrl(`/articles/${article.slug}`),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
     })),
   ];
 }
